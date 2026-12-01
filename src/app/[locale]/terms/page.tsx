@@ -11,6 +11,12 @@ const pageContent = {
     ko: '이용약관',
     es: 'Términos del Servicio',
     pt: 'Termos de Serviço',
+    fr: 'Conditions d’Utilisation',
+    de: 'Nutzungsbedingungen',
+    ru: 'Условия использования',
+    ar: 'شروط الخدمة',
+    hi: 'सेवा शर्तें',
+    it: 'Termini di Servizio',
   } as Record<Locale, string>,
   lastUpdated: {
     en: 'Last updated: June 1, 2025',
@@ -19,6 +25,12 @@ const pageContent = {
     ko: '최종 업데이트: 2025년 6월 1일',
     es: 'Última actualización: 1 de junio de 2025',
     pt: 'Última atualização: 1 de junho de 2025',
+    fr: 'Dernière mise à jour : 1er juin 2025',
+    de: 'Zuletzt aktualisiert: 1. Juni 2025',
+    ru: 'Последнее обновление: 1 июня 2025 г.',
+    ar: 'آخر تحديث: 1 يونيو 2025',
+    hi: 'अंतिम अपडेट: 1 जून 2025',
+    it: 'Ultimo aggiornamento: 1 giugno 2025',
   } as Record<Locale, string>,
   sections: [
     {
@@ -30,6 +42,12 @@ const pageContent = {
         ko: '1. 약관 동의',
         es: '1. Aceptación de los Términos',
         pt: '1. Aceitação dos Termos',
+        fr: '1. Acceptation des conditions',
+        de: '1. Annahme der Bedingungen',
+        ru: '1. Принятие условий',
+        ar: '1. قبول الشروط',
+        hi: '1. शर्तों की स्वीकृति',
+        it: '1. Accettazione dei termini',
       } as Record<Locale, string>,
       bodies: {
         en: `By accessing or using {siteName} (the "Site"), you agree to be bound by these Terms of Service (the "Terms"). If you do not agree with any part of these Terms, you must not use the Site. These Terms apply to all visitors, users, and others who access or use the Site.
@@ -50,6 +68,24 @@ const pageContent = {
         pt: `Ao acessar ou usar o {siteName} (o "Site"), você concorda em ficar vinculado a estes Termos de Serviço (os "Termos"). Se você não concordar com qualquer parte destes Termos, não deve usar o Site. Estes Termos se aplicam a todos os visitantes, usuários e outras pessoas que acessam ou usam o Site.
 
 O {siteName} é uma ferramenta de conversão de unidades online que fornece serviços gratuitos de conversão entre várias unidades de medida, incluindo, mas não se limitando a comprimento, peso, temperatura, área, volume, velocidade, armazenamento de dados, tempo, moeda, pressão, energia, potência, ângulo, frequência, consumo de combustível, força, torque e densidade.`,
+        fr: `Al acceder o utilizar {siteName} (el "Sitio"), usted acepta estar sujeto a estos Términos de Servicio (los "Términos"). Si no está de acuerdo con alguna parte de estos Términos, no debe utilizar el Sitio. Estos Términos se aplican a todos los visitantes, usuarios y otras personas que accedan o utilicen el Sitio.
+
+{siteName} es una herramienta de conversión de unidades en línea que proporciona servicios gratuitos de conversión entre diversas unidades de medida, incluyendo pero no limitado a longitud, peso, temperatura, área, volumen, velocidad, almacenamiento de datos, tiempo, moneda, presión, energía, potencia, ángulo, frecuencia, consumo de combustible, fuerza, torque y densidad.`,
+        de: `Al acceder o utilizar {siteName} (el "Sitio"), usted acepta estar sujeto a estos Términos de Servicio (los "Términos"). Si no está de acuerdo con alguna parte de estos Términos, no debe utilizar el Sitio. Estos Términos se aplican a todos los visitantes, usuarios y otras personas que accedan o utilicen el Sitio.
+
+{siteName} es una herramienta de conversión de unidades en línea que proporciona servicios gratuitos de conversión entre diversas unidades de medida, incluyendo pero no limitado a longitud, peso, temperatura, área, volumen, velocidad, almacenamiento de datos, tiempo, moneda, presión, energía, potencia, ángulo, frecuencia, consumo de combustible, fuerza, torque y densidad.`,
+        ru: `Al acceder o utilizar {siteName} (el "Sitio"), usted acepta estar sujeto a estos Términos de Servicio (los "Términos"). Si no está de acuerdo con alguna parte de estos Términos, no debe utilizar el Sitio. Estos Términos se aplican a todos los visitantes, usuarios y otras personas que accedan o utilicen el Sitio.
+
+{siteName} es una herramienta de conversión de unidades en línea que proporciona servicios gratuitos de conversión entre diversas unidades de medida, incluyendo pero no limitado a longitud, peso, temperatura, área, volumen, velocidad, almacenamiento de datos, tiempo, moneda, presión, energía, potencia, ángulo, frecuencia, consumo de combustible, fuerza, torque y densidad.`,
+        ar: `Al acceder o utilizar {siteName} (el "Sitio"), usted acepta estar sujeto a estos Términos de Servicio (los "Términos"). Si no está de acuerdo con alguna parte de estos Términos, no debe utilizar el Sitio. Estos Términos se aplican a todos los visitantes, usuarios y otras personas que accedan o utilicen el Sitio.
+
+{siteName} es una herramienta de conversión de unidades en línea que proporciona servicios gratuitos de conversión entre diversas unidades de medida, incluyendo pero no limitado a longitud, peso, temperatura, área, volumen, velocidad, almacenamiento de datos, tiempo, moneda, presión, energía, potencia, ángulo, frecuencia, consumo de combustible, fuerza, torque y densidad.`,
+        hi: `Al acceder o utilizar {siteName} (el "Sitio"), usted acepta estar sujeto a estos Términos de Servicio (los "Términos"). Si no está de acuerdo con alguna parte de estos Términos, no debe utilizar el Sitio. Estos Términos se aplican a todos los visitantes, usuarios y otras personas que accedan o utilicen el Sitio.
+
+{siteName} es una herramienta de conversión de unidades en línea que proporciona servicios gratuitos de conversión entre diversas unidades de medida, incluyendo pero no limitado a longitud, peso, temperatura, área, volumen, velocidad, almacenamiento de datos, tiempo, moneda, presión, energía, potencia, ángulo, frecuencia, consumo de combustible, fuerza, torque y densidad.`,
+        it: `Al acceder o utilizar {siteName} (el "Sitio"), usted acepta estar sujeto a estos Términos de Servicio (los "Términos"). Si no está de acuerdo con alguna parte de estos Términos, no debe utilizar el Sitio. Estos Términos se aplican a todos los visitantes, usuarios y otras personas que accedan o utilicen el Sitio.
+
+{siteName} es una herramienta de conversión de unidades en línea que proporciona servicios gratuitos de conversión entre diversas unidades de medida, incluyendo pero no limitado a longitud, peso, temperatura, área, volumen, velocidad, almacenamiento de datos, tiempo, moneda, presión, energía, potencia, ángulo, frecuencia, consumo de combustible, fuerza, torque y densidad.`,
       } as Record<Locale, string>,
     },
     {
@@ -61,6 +97,12 @@ O {siteName} é uma ferramenta de conversão de unidades online que fornece serv
         ko: '2. 서비스 이용',
         es: '2. Uso del Servicio',
         pt: '2. Uso do Serviço',
+        fr: '2. Description du service',
+        de: '2. Dienstbeschreibung',
+        ru: '2. Описание сервиса',
+        ar: '2. وصف الخدمة',
+        hi: '2. सेवा वर्णन',
+        it: '2. Descrizione del servizio',
       } as Record<Locale, string>,
       bodies: {
         en: `The Site is provided for informational and educational purposes. You may use the conversion tools and browse the Site without creating an account. You agree to use the Site only for lawful purposes and in a manner that does not infringe the rights of, restrict, or inhibit anyone else's use and enjoyment of the Site.
@@ -135,6 +177,78 @@ Você concorda em não:
 - Usar o Site para realizar qualquer atividade comercial não autorizada
 
 Todas as conversões realizadas no Site são apenas para fins de referência. Embora nos esforcemos pela precisão, não garantimos a exatidão dos resultados de conversão. Você deve verificar independentemente as conversões críticas antes de confiar nelas.`,
+        fr: `El Sitio se proporciona con fines informativos y educativos. Puede utilizar las herramientas de conversión y navegar por el Sitio sin crear una cuenta. Usted acepta utilizar el Sitio solo para fines legales y de una manera que no infrinja los derechos de otros, ni restrinja o inhiba el uso y disfrute del Sitio por parte de terceros.
+
+Usted acepta no:
+
+- Utilizar el Sitio de cualquier manera que viole las leyes o regulaciones locales, nacionales o internacionales aplicables
+- Intentar interferir con el funcionamiento adecuado del Sitio, incluyendo la introducción de virus, malware u otro código dañino
+- Utilizar cualquier medio automatizado (como bots, scrapers o spiders) para acceder o recopilar datos del Sitio sin nuestro permiso expreso por escrito
+- Participar en cualquier actividad que imponga una carga irrazonable o desproporcionadamente grande en nuestra infraestructura
+- Intentar realizar ingeniería inversa, descompilar o desensamblar cualquier aspecto del Sitio
+- Utilizar el Sitio para realizar cualquier actividad comercial no autorizada
+
+Todas las conversiones realizadas en el Sitio son solo con fines de referencia. Si bien nos esforzamos por la precisión, no garantizamos la exactitud de los resultados de conversión. Debe verificar de forma independiente las conversiones críticas antes de confiar en ellas.`,
+        de: `El Sitio se proporciona con fines informativos y educativos. Puede utilizar las herramientas de conversión y navegar por el Sitio sin crear una cuenta. Usted acepta utilizar el Sitio solo para fines legales y de una manera que no infrinja los derechos de otros, ni restrinja o inhiba el uso y disfrute del Sitio por parte de terceros.
+
+Usted acepta no:
+
+- Utilizar el Sitio de cualquier manera que viole las leyes o regulaciones locales, nacionales o internacionales aplicables
+- Intentar interferir con el funcionamiento adecuado del Sitio, incluyendo la introducción de virus, malware u otro código dañino
+- Utilizar cualquier medio automatizado (como bots, scrapers o spiders) para acceder o recopilar datos del Sitio sin nuestro permiso expreso por escrito
+- Participar en cualquier actividad que imponga una carga irrazonable o desproporcionadamente grande en nuestra infraestructura
+- Intentar realizar ingeniería inversa, descompilar o desensamblar cualquier aspecto del Sitio
+- Utilizar el Sitio para realizar cualquier actividad comercial no autorizada
+
+Todas las conversiones realizadas en el Sitio son solo con fines de referencia. Si bien nos esforzamos por la precisión, no garantizamos la exactitud de los resultados de conversión. Debe verificar de forma independiente las conversiones críticas antes de confiar en ellas.`,
+        ru: `El Sitio se proporciona con fines informativos y educativos. Puede utilizar las herramientas de conversión y navegar por el Sitio sin crear una cuenta. Usted acepta utilizar el Sitio solo para fines legales y de una manera que no infrinja los derechos de otros, ni restrinja o inhiba el uso y disfrute del Sitio por parte de terceros.
+
+Usted acepta no:
+
+- Utilizar el Sitio de cualquier manera que viole las leyes o regulaciones locales, nacionales o internacionales aplicables
+- Intentar interferir con el funcionamiento adecuado del Sitio, incluyendo la introducción de virus, malware u otro código dañino
+- Utilizar cualquier medio automatizado (como bots, scrapers o spiders) para acceder o recopilar datos del Sitio sin nuestro permiso expreso por escrito
+- Participar en cualquier actividad que imponga una carga irrazonable o desproporcionadamente grande en nuestra infraestructura
+- Intentar realizar ingeniería inversa, descompilar o desensamblar cualquier aspecto del Sitio
+- Utilizar el Sitio para realizar cualquier actividad comercial no autorizada
+
+Todas las conversiones realizadas en el Sitio son solo con fines de referencia. Si bien nos esforzamos por la precisión, no garantizamos la exactitud de los resultados de conversión. Debe verificar de forma independiente las conversiones críticas antes de confiar en ellas.`,
+        ar: `El Sitio se proporciona con fines informativos y educativos. Puede utilizar las herramientas de conversión y navegar por el Sitio sin crear una cuenta. Usted acepta utilizar el Sitio solo para fines legales y de una manera que no infrinja los derechos de otros, ni restrinja o inhiba el uso y disfrute del Sitio por parte de terceros.
+
+Usted acepta no:
+
+- Utilizar el Sitio de cualquier manera que viole las leyes o regulaciones locales, nacionales o internacionales aplicables
+- Intentar interferir con el funcionamiento adecuado del Sitio, incluyendo la introducción de virus, malware u otro código dañino
+- Utilizar cualquier medio automatizado (como bots, scrapers o spiders) para acceder o recopilar datos del Sitio sin nuestro permiso expreso por escrito
+- Participar en cualquier actividad que imponga una carga irrazonable o desproporcionadamente grande en nuestra infraestructura
+- Intentar realizar ingeniería inversa, descompilar o desensamblar cualquier aspecto del Sitio
+- Utilizar el Sitio para realizar cualquier actividad comercial no autorizada
+
+Todas las conversiones realizadas en el Sitio son solo con fines de referencia. Si bien nos esforzamos por la precisión, no garantizamos la exactitud de los resultados de conversión. Debe verificar de forma independiente las conversiones críticas antes de confiar en ellas.`,
+        hi: `El Sitio se proporciona con fines informativos y educativos. Puede utilizar las herramientas de conversión y navegar por el Sitio sin crear una cuenta. Usted acepta utilizar el Sitio solo para fines legales y de una manera que no infrinja los derechos de otros, ni restrinja o inhiba el uso y disfrute del Sitio por parte de terceros.
+
+Usted acepta no:
+
+- Utilizar el Sitio de cualquier manera que viole las leyes o regulaciones locales, nacionales o internacionales aplicables
+- Intentar interferir con el funcionamiento adecuado del Sitio, incluyendo la introducción de virus, malware u otro código dañino
+- Utilizar cualquier medio automatizado (como bots, scrapers o spiders) para acceder o recopilar datos del Sitio sin nuestro permiso expreso por escrito
+- Participar en cualquier actividad que imponga una carga irrazonable o desproporcionadamente grande en nuestra infraestructura
+- Intentar realizar ingeniería inversa, descompilar o desensamblar cualquier aspecto del Sitio
+- Utilizar el Sitio para realizar cualquier actividad comercial no autorizada
+
+Todas las conversiones realizadas en el Sitio son solo con fines de referencia. Si bien nos esforzamos por la precisión, no garantizamos la exactitud de los resultados de conversión. Debe verificar de forma independiente las conversiones críticas antes de confiar en ellas.`,
+        it: `El Sitio se proporciona con fines informativos y educativos. Puede utilizar las herramientas de conversión y navegar por el Sitio sin crear una cuenta. Usted acepta utilizar el Sitio solo para fines legales y de una manera que no infrinja los derechos de otros, ni restrinja o inhiba el uso y disfrute del Sitio por parte de terceros.
+
+Usted acepta no:
+
+- Utilizar el Sitio de cualquier manera que viole las leyes o regulaciones locales, nacionales o internacionales aplicables
+- Intentar interferir con el funcionamiento adecuado del Sitio, incluyendo la introducción de virus, malware u otro código dañino
+- Utilizar cualquier medio automatizado (como bots, scrapers o spiders) para acceder o recopilar datos del Sitio sin nuestro permiso expreso por escrito
+- Participar en cualquier actividad que imponga una carga irrazonable o desproporcionadamente grande en nuestra infraestructura
+- Intentar realizar ingeniería inversa, descompilar o desensamblar cualquier aspecto del Sitio
+- Utilizar el Sitio para realizar cualquier actividad comercial no autorizada
+
+Todas las conversiones realizadas en el Sitio son solo con fines de referencia. Si bien nos esforzamos por la precisión, no garantizamos la exactitud de los resultados de conversión. Debe verificar de forma independiente las conversiones críticas antes de confiar en ellas.`,
       } as Record<Locale, string>,
     },
     {
@@ -146,6 +260,12 @@ Todas as conversões realizadas no Site são apenas para fins de referência. Em
         ko: '3. 지적 재산권',
         es: '3. Propiedad Intelectual',
         pt: '3. Propriedade Intelectual',
+        fr: '3. Responsabilités de l’utilisateur',
+        de: '3. Nutzerpflichten',
+        ru: '3. Обязанности пользователя',
+        ar: '3. مسؤوليات المستخدم',
+        hi: '3. उपयोगकर्ता की जिमेदारीयें',
+        it: '3. Responsabilità dell’utente',
       } as Record<Locale, string>,
       bodies: {
         en: `The Site and its original content, features, and functionality — including but not limited to the code, design, layout, graphics, logos, and software — are owned by {siteName} and are protected by international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws.
@@ -202,6 +322,60 @@ Você não pode reproduzir, distribuir, modificar, criar trabalhos derivados, ex
 - Você pode imprimir ou baixar uma cópia de um número razoável de páginas do Site para seu uso pessoal e não comercial, e não para reprodução, publicação ou distribuição posterior
 
 O nome e logotipo do {siteName} são marcas registradas do {siteName}. Você não pode usar essas marcas sem nossa permissão prévia por escrito.`,
+        fr: `El Sitio y su contenido original, características y funcionalidad, incluyendo pero no limitado al código, diseño, maquetación, gráficos, logotipos y software, son propiedad de {siteName} y están protegidos por leyes internacionales de derechos de autor, marcas registradas, patentes, secretos comerciales y otras leyes de propiedad intelectual o derechos de propiedad.
+
+No puede reproducir, distribuir, modificar, crear trabajos derivados, exhibir públicamente, ejecutar públicamente, volver a publicar, descargar, almacenar o transmitir ningún material del Sitio sin nuestro consentimiento previo por escrito, excepto en los siguientes casos:
+
+- Su computadora puede almacenar temporalmente copias de dichos materiales en RAM incidentales a su acceso y visualización de esos materiales
+- Puede almacenar archivos que su navegador web almacene automáticamente en caché para mejorar la visualización
+- Puede imprimir o descargar una copia de un número razonable de páginas del Sitio para su uso personal y no comercial, y no para su posterior reproducción, publicación o distribución
+
+El nombre y el logotipo de {siteName} son marcas registradas de {siteName}. No puede utilizar estas marcas sin nuestro permiso previo por escrito.`,
+        de: `El Sitio y su contenido original, características y funcionalidad, incluyendo pero no limitado al código, diseño, maquetación, gráficos, logotipos y software, son propiedad de {siteName} y están protegidos por leyes internacionales de derechos de autor, marcas registradas, patentes, secretos comerciales y otras leyes de propiedad intelectual o derechos de propiedad.
+
+No puede reproducir, distribuir, modificar, crear trabajos derivados, exhibir públicamente, ejecutar públicamente, volver a publicar, descargar, almacenar o transmitir ningún material del Sitio sin nuestro consentimiento previo por escrito, excepto en los siguientes casos:
+
+- Su computadora puede almacenar temporalmente copias de dichos materiales en RAM incidentales a su acceso y visualización de esos materiales
+- Puede almacenar archivos que su navegador web almacene automáticamente en caché para mejorar la visualización
+- Puede imprimir o descargar una copia de un número razonable de páginas del Sitio para su uso personal y no comercial, y no para su posterior reproducción, publicación o distribución
+
+El nombre y el logotipo de {siteName} son marcas registradas de {siteName}. No puede utilizar estas marcas sin nuestro permiso previo por escrito.`,
+        ru: `El Sitio y su contenido original, características y funcionalidad, incluyendo pero no limitado al código, diseño, maquetación, gráficos, logotipos y software, son propiedad de {siteName} y están protegidos por leyes internacionales de derechos de autor, marcas registradas, patentes, secretos comerciales y otras leyes de propiedad intelectual o derechos de propiedad.
+
+No puede reproducir, distribuir, modificar, crear trabajos derivados, exhibir públicamente, ejecutar públicamente, volver a publicar, descargar, almacenar o transmitir ningún material del Sitio sin nuestro consentimiento previo por escrito, excepto en los siguientes casos:
+
+- Su computadora puede almacenar temporalmente copias de dichos materiales en RAM incidentales a su acceso y visualización de esos materiales
+- Puede almacenar archivos que su navegador web almacene automáticamente en caché para mejorar la visualización
+- Puede imprimir o descargar una copia de un número razonable de páginas del Sitio para su uso personal y no comercial, y no para su posterior reproducción, publicación o distribución
+
+El nombre y el logotipo de {siteName} son marcas registradas de {siteName}. No puede utilizar estas marcas sin nuestro permiso previo por escrito.`,
+        ar: `El Sitio y su contenido original, características y funcionalidad, incluyendo pero no limitado al código, diseño, maquetación, gráficos, logotipos y software, son propiedad de {siteName} y están protegidos por leyes internacionales de derechos de autor, marcas registradas, patentes, secretos comerciales y otras leyes de propiedad intelectual o derechos de propiedad.
+
+No puede reproducir, distribuir, modificar, crear trabajos derivados, exhibir públicamente, ejecutar públicamente, volver a publicar, descargar, almacenar o transmitir ningún material del Sitio sin nuestro consentimiento previo por escrito, excepto en los siguientes casos:
+
+- Su computadora puede almacenar temporalmente copias de dichos materiales en RAM incidentales a su acceso y visualización de esos materiales
+- Puede almacenar archivos que su navegador web almacene automáticamente en caché para mejorar la visualización
+- Puede imprimir o descargar una copia de un número razonable de páginas del Sitio para su uso personal y no comercial, y no para su posterior reproducción, publicación o distribución
+
+El nombre y el logotipo de {siteName} son marcas registradas de {siteName}. No puede utilizar estas marcas sin nuestro permiso previo por escrito.`,
+        hi: `El Sitio y su contenido original, características y funcionalidad, incluyendo pero no limitado al código, diseño, maquetación, gráficos, logotipos y software, son propiedad de {siteName} y están protegidos por leyes internacionales de derechos de autor, marcas registradas, patentes, secretos comerciales y otras leyes de propiedad intelectual o derechos de propiedad.
+
+No puede reproducir, distribuir, modificar, crear trabajos derivados, exhibir públicamente, ejecutar públicamente, volver a publicar, descargar, almacenar o transmitir ningún material del Sitio sin nuestro consentimiento previo por escrito, excepto en los siguientes casos:
+
+- Su computadora puede almacenar temporalmente copias de dichos materiales en RAM incidentales a su acceso y visualización de esos materiales
+- Puede almacenar archivos que su navegador web almacene automáticamente en caché para mejorar la visualización
+- Puede imprimir o descargar una copia de un número razonable de páginas del Sitio para su uso personal y no comercial, y no para su posterior reproducción, publicación o distribución
+
+El nombre y el logotipo de {siteName} son marcas registradas de {siteName}. No puede utilizar estas marcas sin nuestro permiso previo por escrito.`,
+        it: `El Sitio y su contenido original, características y funcionalidad, incluyendo pero no limitado al código, diseño, maquetación, gráficos, logotipos y software, son propiedad de {siteName} y están protegidos por leyes internacionales de derechos de autor, marcas registradas, patentes, secretos comerciales y otras leyes de propiedad intelectual o derechos de propiedad.
+
+No puede reproducir, distribuir, modificar, crear trabajos derivados, exhibir públicamente, ejecutar públicamente, volver a publicar, descargar, almacenar o transmitir ningún material del Sitio sin nuestro consentimiento previo por escrito, excepto en los siguientes casos:
+
+- Su computadora puede almacenar temporalmente copias de dichos materiales en RAM incidentales a su acceso y visualización de esos materiales
+- Puede almacenar archivos que su navegador web almacene automáticamente en caché para mejorar la visualización
+- Puede imprimir o descargar una copia de un número razonable de páginas del Sitio para su uso personal y no comercial, y no para su posterior reproducción, publicación o distribución
+
+El nombre y el logotipo de {siteName} son marcas registradas de {siteName}. No puede utilizar estas marcas sin nuestro permiso previo por escrito.`,
       } as Record<Locale, string>,
     },
     {
@@ -213,6 +387,12 @@ O nome e logotipo do {siteName} são marcas registradas do {siteName}. Você nã
         ko: '4. 보증 부인',
         es: '4. Exención de Garantías',
         pt: '4. Isenção de Garantias',
+        fr: '4. Propriété intellectuelle',
+        de: '4. Geistiges Eigentum',
+        ru: '4. Интеллектуальная собственность',
+        ar: '4. الملكية الفكرية',
+        hi: '4. बौद्धिक संपत्ति',
+        it: '4. Proprietà intellettuale',
       } as Record<Locale, string>,
       bodies: {
         en: `THE SITE IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS, WITHOUT ANY WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, {siteName} DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
@@ -281,6 +461,72 @@ O {siteName} NÃO GARANTE QUE:
 - Os resultados de conversão são adequados para decisões financeiras, médicas, legais, de engenharia ou qualquer outra decisão profissional
 
 Você reconhece que os resultados de conversão fornecidos pelo Site são apenas para referência geral e não devem ser usados para aplicações críticas, como dosagens médicas, transações financeiras, cálculos de engenharia, conformidade legal ou qualquer outra situação em que informações imprecisas possam resultar em danos, perdas ou responsabilidade.`,
+        fr: `EL SITIO SE PROPORCIONA "TAL CUAL" Y "SEGÚN DISPONIBILIDAD", SIN GARANTÍAS DE NINGÚN TIPO, YA SEAN EXPRESAS O IMPLÍCITAS. EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, {siteName} RENUNCIA A TODAS LAS GARANTÍAS, EXPRESAS O IMPLÍCITAS, INCLUYENDO PERO NO LIMITADO A GARANTÍAS IMPLÍCITAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, TÍTULO Y NO INFRACCIÓN.
+
+{siteName} NO GARANTIZA QUE:
+
+- El Sitio funcionará sin interrupciones, será seguro o estará disponible en ningún momento o lugar en particular
+- Los errores o defectos serán corregidos
+- Los resultados obtenidos del uso del Sitio serán precisos, confiables o adecuados para sus propósitos
+- El Sitio esté libre de virus u otros componentes dañinos
+- Los resultados de conversión sean adecuados para decisiones financieras, médicas, legales, de ingeniería o cualquier otra decisión profesional
+
+Usted reconoce que los resultados de conversión proporcionados por el Sitio son solo para referencia general y no deben ser utilizados para aplicaciones críticas como dosis médicas, transacciones financieras, cálculos de ingeniería, cumplimiento legal o cualquier otra situación donde información inexacta podría resultar en daño, pérdida o responsabilidad.`,
+        de: `EL SITIO SE PROPORCIONA "TAL CUAL" Y "SEGÚN DISPONIBILIDAD", SIN GARANTÍAS DE NINGÚN TIPO, YA SEAN EXPRESAS O IMPLÍCITAS. EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, {siteName} RENUNCIA A TODAS LAS GARANTÍAS, EXPRESAS O IMPLÍCITAS, INCLUYENDO PERO NO LIMITADO A GARANTÍAS IMPLÍCITAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, TÍTULO Y NO INFRACCIÓN.
+
+{siteName} NO GARANTIZA QUE:
+
+- El Sitio funcionará sin interrupciones, será seguro o estará disponible en ningún momento o lugar en particular
+- Los errores o defectos serán corregidos
+- Los resultados obtenidos del uso del Sitio serán precisos, confiables o adecuados para sus propósitos
+- El Sitio esté libre de virus u otros componentes dañinos
+- Los resultados de conversión sean adecuados para decisiones financieras, médicas, legales, de ingeniería o cualquier otra decisión profesional
+
+Usted reconoce que los resultados de conversión proporcionados por el Sitio son solo para referencia general y no deben ser utilizados para aplicaciones críticas como dosis médicas, transacciones financieras, cálculos de ingeniería, cumplimiento legal o cualquier otra situación donde información inexacta podría resultar en daño, pérdida o responsabilidad.`,
+        ru: `EL SITIO SE PROPORCIONA "TAL CUAL" Y "SEGÚN DISPONIBILIDAD", SIN GARANTÍAS DE NINGÚN TIPO, YA SEAN EXPRESAS O IMPLÍCITAS. EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, {siteName} RENUNCIA A TODAS LAS GARANTÍAS, EXPRESAS O IMPLÍCITAS, INCLUYENDO PERO NO LIMITADO A GARANTÍAS IMPLÍCITAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, TÍTULO Y NO INFRACCIÓN.
+
+{siteName} NO GARANTIZA QUE:
+
+- El Sitio funcionará sin interrupciones, será seguro o estará disponible en ningún momento o lugar en particular
+- Los errores o defectos serán corregidos
+- Los resultados obtenidos del uso del Sitio serán precisos, confiables o adecuados para sus propósitos
+- El Sitio esté libre de virus u otros componentes dañinos
+- Los resultados de conversión sean adecuados para decisiones financieras, médicas, legales, de ingeniería o cualquier otra decisión profesional
+
+Usted reconoce que los resultados de conversión proporcionados por el Sitio son solo para referencia general y no deben ser utilizados para aplicaciones críticas como dosis médicas, transacciones financieras, cálculos de ingeniería, cumplimiento legal o cualquier otra situación donde información inexacta podría resultar en daño, pérdida o responsabilidad.`,
+        ar: `EL SITIO SE PROPORCIONA "TAL CUAL" Y "SEGÚN DISPONIBILIDAD", SIN GARANTÍAS DE NINGÚN TIPO, YA SEAN EXPRESAS O IMPLÍCITAS. EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, {siteName} RENUNCIA A TODAS LAS GARANTÍAS, EXPRESAS O IMPLÍCITAS, INCLUYENDO PERO NO LIMITADO A GARANTÍAS IMPLÍCITAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, TÍTULO Y NO INFRACCIÓN.
+
+{siteName} NO GARANTIZA QUE:
+
+- El Sitio funcionará sin interrupciones, será seguro o estará disponible en ningún momento o lugar en particular
+- Los errores o defectos serán corregidos
+- Los resultados obtenidos del uso del Sitio serán precisos, confiables o adecuados para sus propósitos
+- El Sitio esté libre de virus u otros componentes dañinos
+- Los resultados de conversión sean adecuados para decisiones financieras, médicas, legales, de ingeniería o cualquier otra decisión profesional
+
+Usted reconoce que los resultados de conversión proporcionados por el Sitio son solo para referencia general y no deben ser utilizados para aplicaciones críticas como dosis médicas, transacciones financieras, cálculos de ingeniería, cumplimiento legal o cualquier otra situación donde información inexacta podría resultar en daño, pérdida o responsabilidad.`,
+        hi: `EL SITIO SE PROPORCIONA "TAL CUAL" Y "SEGÚN DISPONIBILIDAD", SIN GARANTÍAS DE NINGÚN TIPO, YA SEAN EXPRESAS O IMPLÍCITAS. EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, {siteName} RENUNCIA A TODAS LAS GARANTÍAS, EXPRESAS O IMPLÍCITAS, INCLUYENDO PERO NO LIMITADO A GARANTÍAS IMPLÍCITAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, TÍTULO Y NO INFRACCIÓN.
+
+{siteName} NO GARANTIZA QUE:
+
+- El Sitio funcionará sin interrupciones, será seguro o estará disponible en ningún momento o lugar en particular
+- Los errores o defectos serán corregidos
+- Los resultados obtenidos del uso del Sitio serán precisos, confiables o adecuados para sus propósitos
+- El Sitio esté libre de virus u otros componentes dañinos
+- Los resultados de conversión sean adecuados para decisiones financieras, médicas, legales, de ingeniería o cualquier otra decisión profesional
+
+Usted reconoce que los resultados de conversión proporcionados por el Sitio son solo para referencia general y no deben ser utilizados para aplicaciones críticas como dosis médicas, transacciones financieras, cálculos de ingeniería, cumplimiento legal o cualquier otra situación donde información inexacta podría resultar en daño, pérdida o responsabilidad.`,
+        it: `EL SITIO SE PROPORCIONA "TAL CUAL" Y "SEGÚN DISPONIBILIDAD", SIN GARANTÍAS DE NINGÚN TIPO, YA SEAN EXPRESAS O IMPLÍCITAS. EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, {siteName} RENUNCIA A TODAS LAS GARANTÍAS, EXPRESAS O IMPLÍCITAS, INCLUYENDO PERO NO LIMITADO A GARANTÍAS IMPLÍCITAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO PARTICULAR, TÍTULO Y NO INFRACCIÓN.
+
+{siteName} NO GARANTIZA QUE:
+
+- El Sitio funcionará sin interrupciones, será seguro o estará disponible en ningún momento o lugar en particular
+- Los errores o defectos serán corregidos
+- Los resultados obtenidos del uso del Sitio serán precisos, confiables o adecuados para sus propósitos
+- El Sitio esté libre de virus u otros componentes dañinos
+- Los resultados de conversión sean adecuados para decisiones financieras, médicas, legales, de ingeniería o cualquier otra decisión profesional
+
+Usted reconoce que los resultados de conversión proporcionados por el Sitio son solo para referencia general y no deben ser utilizados para aplicaciones críticas como dosis médicas, transacciones financieras, cálculos de ingeniería, cumplimiento legal o cualquier otra situación donde información inexacta podría resultar en daño, pérdida o responsabilidad.`,
       } as Record<Locale, string>,
     },
     {
@@ -292,6 +538,12 @@ Você reconhece que os resultados de conversão fornecidos pelo Site são apenas
         ko: '5. 책임 제한',
         es: '5. Limitación de Responsabilidad',
         pt: '5. Limitação de Responsabilidade',
+        fr: '5. Avertissement',
+        de: '5. Haftungsausschluss',
+        ru: '5. Отказ от гарантий',
+        ar: '5. إخلاء المسؤولية',
+        hi: '5. अस्वीकृति',
+        it: '5. Esenzione di responsabilità',
       } as Record<Locale, string>,
       bodies: {
         en: `TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL {siteName}, ITS OWNERS, OPERATORS, EMPLOYEES, AGENTS, OR AFFILIATES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, OR OTHER INTANGIBLE LOSSES, RESULTING FROM:
@@ -348,6 +600,60 @@ Esta limitación de responsabilidad se aplica independientemente de si la supues
 - Quaisquer erros, imprecisões ou omissões nos resultados de conversão ou qualquer outro conteúdo no Site
 
 Esta limitação de responsabilidade se aplica independentemente de a suposta responsabilidade ser baseada em contrato, ato ilícito, negligência, responsabilidade objetiva ou qualquer outra base, mesmo que o {siteName} tenha sido informado da possibilidade de tais danos. Algumas jurisdições não permitem a exclusão de certas garantias ou a limitação de responsabilidade por danos incidentais ou conseqüenciais, portanto, algumas das limitações acima podem não se aplicar a você.`,
+        fr: `EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, EN NINGÚN CASO {siteName}, SUS PROPIETARIOS, OPERADORES, EMPLEADOS, AGENTES O AFILIADOS SERÁN RESPONSABLES POR DAÑOS DIRECTOS, INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES O PUNITIVOS, INCLUYENDO PERO NO LIMITADO A DAÑOS POR PÉRDIDA DE GANANCIAS, BUENA VOLUNTAD, USO, DATOS U OTRAS PÉRDIDAS INTANGIBLES, RESULTANTES DE:
+
+- Su uso o incapacidad de usar el Sitio
+- Cualquier conducta o contenido de cualquier tercero en el Sitio
+- Cualquier contenido obtenido del Sitio
+- Acceso, uso o alteración no autorizados de sus transmisiones o contenido
+- Cualquier error, inexactitud u omisión en los resultados de conversión o cualquier otro contenido del Sitio
+
+Esta limitación de responsabilidad se aplica independientemente de si la supuesta responsabilidad se basa en contrato, agravio, negligencia, responsabilidad estricta o cualquier otra base, incluso si {siteName} ha sido informado de la posibilidad de dicho daño. Algunas jurisdicciones no permiten la exclusión de ciertas garantías o la limitación de responsabilidad por daños incidentales o consecuenciales, por lo que algunas de las limitaciones anteriores pueden no aplicarse a usted.`,
+        de: `EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, EN NINGÚN CASO {siteName}, SUS PROPIETARIOS, OPERADORES, EMPLEADOS, AGENTES O AFILIADOS SERÁN RESPONSABLES POR DAÑOS DIRECTOS, INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES O PUNITIVOS, INCLUYENDO PERO NO LIMITADO A DAÑOS POR PÉRDIDA DE GANANCIAS, BUENA VOLUNTAD, USO, DATOS U OTRAS PÉRDIDAS INTANGIBLES, RESULTANTES DE:
+
+- Su uso o incapacidad de usar el Sitio
+- Cualquier conducta o contenido de cualquier tercero en el Sitio
+- Cualquier contenido obtenido del Sitio
+- Acceso, uso o alteración no autorizados de sus transmisiones o contenido
+- Cualquier error, inexactitud u omisión en los resultados de conversión o cualquier otro contenido del Sitio
+
+Esta limitación de responsabilidad se aplica independientemente de si la supuesta responsabilidad se basa en contrato, agravio, negligencia, responsabilidad estricta o cualquier otra base, incluso si {siteName} ha sido informado de la posibilidad de dicho daño. Algunas jurisdicciones no permiten la exclusión de ciertas garantías o la limitación de responsabilidad por daños incidentales o consecuenciales, por lo que algunas de las limitaciones anteriores pueden no aplicarse a usted.`,
+        ru: `EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, EN NINGÚN CASO {siteName}, SUS PROPIETARIOS, OPERADORES, EMPLEADOS, AGENTES O AFILIADOS SERÁN RESPONSABLES POR DAÑOS DIRECTOS, INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES O PUNITIVOS, INCLUYENDO PERO NO LIMITADO A DAÑOS POR PÉRDIDA DE GANANCIAS, BUENA VOLUNTAD, USO, DATOS U OTRAS PÉRDIDAS INTANGIBLES, RESULTANTES DE:
+
+- Su uso o incapacidad de usar el Sitio
+- Cualquier conducta o contenido de cualquier tercero en el Sitio
+- Cualquier contenido obtenido del Sitio
+- Acceso, uso o alteración no autorizados de sus transmisiones o contenido
+- Cualquier error, inexactitud u omisión en los resultados de conversión o cualquier otro contenido del Sitio
+
+Esta limitación de responsabilidad se aplica independientemente de si la supuesta responsabilidad se basa en contrato, agravio, negligencia, responsabilidad estricta o cualquier otra base, incluso si {siteName} ha sido informado de la posibilidad de dicho daño. Algunas jurisdicciones no permiten la exclusión de ciertas garantías o la limitación de responsabilidad por daños incidentales o consecuenciales, por lo que algunas de las limitaciones anteriores pueden no aplicarse a usted.`,
+        ar: `EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, EN NINGÚN CASO {siteName}, SUS PROPIETARIOS, OPERADORES, EMPLEADOS, AGENTES O AFILIADOS SERÁN RESPONSABLES POR DAÑOS DIRECTOS, INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES O PUNITIVOS, INCLUYENDO PERO NO LIMITADO A DAÑOS POR PÉRDIDA DE GANANCIAS, BUENA VOLUNTAD, USO, DATOS U OTRAS PÉRDIDAS INTANGIBLES, RESULTANTES DE:
+
+- Su uso o incapacidad de usar el Sitio
+- Cualquier conducta o contenido de cualquier tercero en el Sitio
+- Cualquier contenido obtenido del Sitio
+- Acceso, uso o alteración no autorizados de sus transmisiones o contenido
+- Cualquier error, inexactitud u omisión en los resultados de conversión o cualquier otro contenido del Sitio
+
+Esta limitación de responsabilidad se aplica independientemente de si la supuesta responsabilidad se basa en contrato, agravio, negligencia, responsabilidad estricta o cualquier otra base, incluso si {siteName} ha sido informado de la posibilidad de dicho daño. Algunas jurisdicciones no permiten la exclusión de ciertas garantías o la limitación de responsabilidad por daños incidentales o consecuenciales, por lo que algunas de las limitaciones anteriores pueden no aplicarse a usted.`,
+        hi: `EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, EN NINGÚN CASO {siteName}, SUS PROPIETARIOS, OPERADORES, EMPLEADOS, AGENTES O AFILIADOS SERÁN RESPONSABLES POR DAÑOS DIRECTOS, INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES O PUNITIVOS, INCLUYENDO PERO NO LIMITADO A DAÑOS POR PÉRDIDA DE GANANCIAS, BUENA VOLUNTAD, USO, DATOS U OTRAS PÉRDIDAS INTANGIBLES, RESULTANTES DE:
+
+- Su uso o incapacidad de usar el Sitio
+- Cualquier conducta o contenido de cualquier tercero en el Sitio
+- Cualquier contenido obtenido del Sitio
+- Acceso, uso o alteración no autorizados de sus transmisiones o contenido
+- Cualquier error, inexactitud u omisión en los resultados de conversión o cualquier otro contenido del Sitio
+
+Esta limitación de responsabilidad se aplica independientemente de si la supuesta responsabilidad se basa en contrato, agravio, negligencia, responsabilidad estricta o cualquier otra base, incluso si {siteName} ha sido informado de la posibilidad de dicho daño. Algunas jurisdicciones no permiten la exclusión de ciertas garantías o la limitación de responsabilidad por daños incidentales o consecuenciales, por lo que algunas de las limitaciones anteriores pueden no aplicarse a usted.`,
+        it: `EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY APLICABLE, EN NINGÚN CASO {siteName}, SUS PROPIETARIOS, OPERADORES, EMPLEADOS, AGENTES O AFILIADOS SERÁN RESPONSABLES POR DAÑOS DIRECTOS, INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENCIALES O PUNITIVOS, INCLUYENDO PERO NO LIMITADO A DAÑOS POR PÉRDIDA DE GANANCIAS, BUENA VOLUNTAD, USO, DATOS U OTRAS PÉRDIDAS INTANGIBLES, RESULTANTES DE:
+
+- Su uso o incapacidad de usar el Sitio
+- Cualquier conducta o contenido de cualquier tercero en el Sitio
+- Cualquier contenido obtenido del Sitio
+- Acceso, uso o alteración no autorizados de sus transmisiones o contenido
+- Cualquier error, inexactitud u omisión en los resultados de conversión o cualquier otro contenido del Sitio
+
+Esta limitación de responsabilidad se aplica independientemente de si la supuesta responsabilidad se basa en contrato, agravio, negligencia, responsabilidad estricta o cualquier otra base, incluso si {siteName} ha sido informado de la posibilidad de dicho daño. Algunas jurisdicciones no permiten la exclusión de ciertas garantías o la limitación de responsabilidad por daños incidentales o consecuenciales, por lo que algunas de las limitaciones anteriores pueden no aplicarse a usted.`,
       } as Record<Locale, string>,
     },
     {
@@ -359,6 +665,12 @@ Esta limitação de responsabilidade se aplica independentemente de a suposta re
         ko: '6. 면책',
         es: '6. Indemnización',
         pt: '6. Indenização',
+        fr: '6. Limitation de responsabilité',
+        de: '6. Haftungsbeschränkung',
+        ru: '6. Ограничение ответственности',
+        ar: '6. حدود المسؤولية',
+        hi: '6. दायित्व की सीमा',
+        it: '6. Limitazione di responsabilità',
       } as Record<Locale, string>,
       bodies: {
         en: `You agree to indemnify, defend, and hold harmless {siteName}, its owners, operators, employees, agents, and affiliates from and against any and all claims, damages, obligations, losses, liabilities, costs, or debt, and expenses (including but not limited to reasonable attorneys' fees) arising from:
@@ -409,6 +721,54 @@ Esta obligación de indemnización sobrevivirá a la terminación de estos Térm
 - Qualquer reclamação de que seu uso do Site causou danos a terceiros
 
 Esta obrigação de indenização sobreviverá à rescisão destes Termos e ao seu uso do Site.`,
+        fr: `Usted acepta indemnizar, defender y mantener indemne a {siteName}, sus propietarios, operadores, empleados, agentes y afiliados de y contra cualquier reclamo, daño, obligación, pérdida, responsabilidad, costo o deuda, y gastos (incluyendo pero no limitado a honorarios razonables de abogados) que surjan de:
+
+- Su uso y acceso al Sitio
+- Su violación de cualquier término de estos Términos
+- Su violación de cualquier derecho de terceros, incluyendo sin limitación cualquier derecho de autor, propiedad o privacidad
+- Cualquier reclamo de que su uso del Sitio causó daños a un tercero
+
+Esta obligación de indemnización sobrevivirá a la terminación de estos Términos y a su uso del Sitio.`,
+        de: `Usted acepta indemnizar, defender y mantener indemne a {siteName}, sus propietarios, operadores, empleados, agentes y afiliados de y contra cualquier reclamo, daño, obligación, pérdida, responsabilidad, costo o deuda, y gastos (incluyendo pero no limitado a honorarios razonables de abogados) que surjan de:
+
+- Su uso y acceso al Sitio
+- Su violación de cualquier término de estos Términos
+- Su violación de cualquier derecho de terceros, incluyendo sin limitación cualquier derecho de autor, propiedad o privacidad
+- Cualquier reclamo de que su uso del Sitio causó daños a un tercero
+
+Esta obligación de indemnización sobrevivirá a la terminación de estos Términos y a su uso del Sitio.`,
+        ru: `Usted acepta indemnizar, defender y mantener indemne a {siteName}, sus propietarios, operadores, empleados, agentes y afiliados de y contra cualquier reclamo, daño, obligación, pérdida, responsabilidad, costo o deuda, y gastos (incluyendo pero no limitado a honorarios razonables de abogados) que surjan de:
+
+- Su uso y acceso al Sitio
+- Su violación de cualquier término de estos Términos
+- Su violación de cualquier derecho de terceros, incluyendo sin limitación cualquier derecho de autor, propiedad o privacidad
+- Cualquier reclamo de que su uso del Sitio causó daños a un tercero
+
+Esta obligación de indemnización sobrevivirá a la terminación de estos Términos y a su uso del Sitio.`,
+        ar: `Usted acepta indemnizar, defender y mantener indemne a {siteName}, sus propietarios, operadores, empleados, agentes y afiliados de y contra cualquier reclamo, daño, obligación, pérdida, responsabilidad, costo o deuda, y gastos (incluyendo pero no limitado a honorarios razonables de abogados) que surjan de:
+
+- Su uso y acceso al Sitio
+- Su violación de cualquier término de estos Términos
+- Su violación de cualquier derecho de terceros, incluyendo sin limitación cualquier derecho de autor, propiedad o privacidad
+- Cualquier reclamo de que su uso del Sitio causó daños a un tercero
+
+Esta obligación de indemnización sobrevivirá a la terminación de estos Términos y a su uso del Sitio.`,
+        hi: `Usted acepta indemnizar, defender y mantener indemne a {siteName}, sus propietarios, operadores, empleados, agentes y afiliados de y contra cualquier reclamo, daño, obligación, pérdida, responsabilidad, costo o deuda, y gastos (incluyendo pero no limitado a honorarios razonables de abogados) que surjan de:
+
+- Su uso y acceso al Sitio
+- Su violación de cualquier término de estos Términos
+- Su violación de cualquier derecho de terceros, incluyendo sin limitación cualquier derecho de autor, propiedad o privacidad
+- Cualquier reclamo de que su uso del Sitio causó daños a un tercero
+
+Esta obligación de indemnización sobrevivirá a la terminación de estos Términos y a su uso del Sitio.`,
+        it: `Usted acepta indemnizar, defender y mantener indemne a {siteName}, sus propietarios, operadores, empleados, agentes y afiliados de y contra cualquier reclamo, daño, obligación, pérdida, responsabilidad, costo o deuda, y gastos (incluyendo pero no limitado a honorarios razonables de abogados) que surjan de:
+
+- Su uso y acceso al Sitio
+- Su violación de cualquier término de estos Términos
+- Su violación de cualquier derecho de terceros, incluyendo sin limitación cualquier derecho de autor, propiedad o privacidad
+- Cualquier reclamo de que su uso del Sitio causó daños a un tercero
+
+Esta obligación de indemnización sobrevivirá a la terminación de estos Términos y a su uso del Sitio.`,
       } as Record<Locale, string>,
     },
     {
@@ -420,6 +780,12 @@ Esta obrigação de indenização sobreviverá à rescisão destes Termos e ao s
         ko: '7. 타사 링크 및 서비스',
         es: '7. Enlaces y Servicios de Terceros',
         pt: '7. Links e Serviços de Terceiros',
+        fr: '7. Indemnisation',
+        de: '7. Freistellung',
+        ru: '7. Возмещение ущерба',
+        ar: '7. التعويض',
+        hi: '7. अनुप्रस्थापन',
+        it: '7. Indennizzo',
       } as Record<Locale, string>,
       bodies: {
         en: `The Site may contain links to third-party websites, applications, or services that are not owned or controlled by {siteName}. We have no control over, and assume no responsibility for, the content, privacy policies, or practices of any third-party websites or services. You acknowledge and agree that {siteName} shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with the use of or reliance on any such content, goods, or services available on or through any such third-party websites or services.
@@ -440,6 +806,24 @@ Le recomendamos encarecidamente que lea los términos y condiciones y las polít
         pt: `O Site pode conter links para sites, aplicativos ou serviços de terceiros que não são de propriedade ou controlados pelo {siteName}. Não temos controle e não assumimos responsabilidade pelo conteúdo, políticas de privacidade ou práticas de quaisquer sites ou serviços de terceiros. Você reconhece e concorda que o {siteName} não será responsável, direta ou indiretamente, por qualquer dano ou perda causados ou alegadamente causados por ou em conexão com o uso ou confiança em qualquer conteúdo, bens ou serviços disponíveis em ou através de tais sites ou serviços de terceiros.
 
 Recomendamos fortemente que você leia os termos e condições e as políticas de privacidade de quaisquer sites ou serviços de terceiros que visitar.`,
+        fr: `El Sitio puede contener enlaces a sitios web, aplicaciones o servicios de terceros que no son propiedad ni están controlados por {siteName}. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Usted reconoce y acepta que {siteName} no será responsable, directa o indirectamente, por ningún daño o pérdida causados o supuestamente causados por o en relación con el uso o la confianza en cualquier contenido, bienes o servicios disponibles en o a través de dichos sitios web o servicios de terceros.
+
+Le recomendamos encarecidamente que lea los términos y condiciones y las políticas de privacidad de cualquier sitio web o servicio de terceros que visite.`,
+        de: `El Sitio puede contener enlaces a sitios web, aplicaciones o servicios de terceros que no son propiedad ni están controlados por {siteName}. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Usted reconoce y acepta que {siteName} no será responsable, directa o indirectamente, por ningún daño o pérdida causados o supuestamente causados por o en relación con el uso o la confianza en cualquier contenido, bienes o servicios disponibles en o a través de dichos sitios web o servicios de terceros.
+
+Le recomendamos encarecidamente que lea los términos y condiciones y las políticas de privacidad de cualquier sitio web o servicio de terceros que visite.`,
+        ru: `El Sitio puede contener enlaces a sitios web, aplicaciones o servicios de terceros que no son propiedad ni están controlados por {siteName}. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Usted reconoce y acepta que {siteName} no será responsable, directa o indirectamente, por ningún daño o pérdida causados o supuestamente causados por o en relación con el uso o la confianza en cualquier contenido, bienes o servicios disponibles en o a través de dichos sitios web o servicios de terceros.
+
+Le recomendamos encarecidamente que lea los términos y condiciones y las políticas de privacidad de cualquier sitio web o servicio de terceros que visite.`,
+        ar: `El Sitio puede contener enlaces a sitios web, aplicaciones o servicios de terceros que no son propiedad ni están controlados por {siteName}. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Usted reconoce y acepta que {siteName} no será responsable, directa o indirectamente, por ningún daño o pérdida causados o supuestamente causados por o en relación con el uso o la confianza en cualquier contenido, bienes o servicios disponibles en o a través de dichos sitios web o servicios de terceros.
+
+Le recomendamos encarecidamente que lea los términos y condiciones y las políticas de privacidad de cualquier sitio web o servicio de terceros que visite.`,
+        hi: `El Sitio puede contener enlaces a sitios web, aplicaciones o servicios de terceros que no son propiedad ni están controlados por {siteName}. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Usted reconoce y acepta que {siteName} no será responsable, directa o indirectamente, por ningún daño o pérdida causados o supuestamente causados por o en relación con el uso o la confianza en cualquier contenido, bienes o servicios disponibles en o a través de dichos sitios web o servicios de terceros.
+
+Le recomendamos encarecidamente que lea los términos y condiciones y las políticas de privacidad de cualquier sitio web o servicio de terceros que visite.`,
+        it: `El Sitio puede contener enlaces a sitios web, aplicaciones o servicios de terceros que no son propiedad ni están controlados por {siteName}. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Usted reconoce y acepta que {siteName} no será responsable, directa o indirectamente, por ningún daño o pérdida causados o supuestamente causados por o en relación con el uso o la confianza en cualquier contenido, bienes o servicios disponibles en o a través de dichos sitios web o servicios de terceros.
+
+Le recomendamos encarecidamente que lea los términos y condiciones y las políticas de privacidad de cualquier sitio web o servicio de terceros que visite.`,
       } as Record<Locale, string>,
     },
     {
@@ -451,6 +835,12 @@ Recomendamos fortemente que você leia os termos e condições e as políticas d
         ko: '8. 계약 종료',
         es: '8. Terminación',
         pt: '8. Rescisão',
+        fr: '8. Modifications',
+        de: '8. Änderungen',
+        ru: '8. Изменения',
+        ar: '8. التعديلات',
+        hi: '8. संशोधन',
+        it: '8. Modifiche',
       } as Record<Locale, string>,
       bodies: {
         en: `We reserve the right to terminate or suspend your access to the Site immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach these Terms.
@@ -471,6 +861,24 @@ Tras la terminación, su derecho a usar el Sitio cesará inmediatamente. Todas l
         pt: `Reservamo-nos o direito de rescindir ou suspender seu acesso ao Site imediatamente, sem aviso prévio ou responsabilidade, por qualquer motivo, incluindo, sem limitação, se você violar estes Termos.
 
 Após a rescisão, seu direito de usar o Site cessará imediatamente. Todas as disposições destes Termos que, por sua natureza, devem sobreviver à rescisão sobreviverão à rescisão, incluindo, mas não se limitando a, disposições de propriedade, isenções de garantia, indenização e limitações de responsabilidade.`,
+        fr: `Nos reservamos el derecho de terminar o suspender su acceso al Sitio de inmediato, sin previo aviso ni responsabilidad, por cualquier motivo, incluyendo sin limitación si usted incumple estos Términos.
+
+Tras la terminación, su derecho a usar el Sitio cesará inmediatamente. Todas las disposiciones de estos Términos que por su naturaleza deban sobrevivir a la terminación sobrevivirán a la terminación, incluyendo pero no limitado a las disposiciones de propiedad, exclusiones de garantía, indemnización y limitaciones de responsabilidad.`,
+        de: `Nos reservamos el derecho de terminar o suspender su acceso al Sitio de inmediato, sin previo aviso ni responsabilidad, por cualquier motivo, incluyendo sin limitación si usted incumple estos Términos.
+
+Tras la terminación, su derecho a usar el Sitio cesará inmediatamente. Todas las disposiciones de estos Términos que por su naturaleza deban sobrevivir a la terminación sobrevivirán a la terminación, incluyendo pero no limitado a las disposiciones de propiedad, exclusiones de garantía, indemnización y limitaciones de responsabilidad.`,
+        ru: `Nos reservamos el derecho de terminar o suspender su acceso al Sitio de inmediato, sin previo aviso ni responsabilidad, por cualquier motivo, incluyendo sin limitación si usted incumple estos Términos.
+
+Tras la terminación, su derecho a usar el Sitio cesará inmediatamente. Todas las disposiciones de estos Términos que por su naturaleza deban sobrevivir a la terminación sobrevivirán a la terminación, incluyendo pero no limitado a las disposiciones de propiedad, exclusiones de garantía, indemnización y limitaciones de responsabilidad.`,
+        ar: `Nos reservamos el derecho de terminar o suspender su acceso al Sitio de inmediato, sin previo aviso ni responsabilidad, por cualquier motivo, incluyendo sin limitación si usted incumple estos Términos.
+
+Tras la terminación, su derecho a usar el Sitio cesará inmediatamente. Todas las disposiciones de estos Términos que por su naturaleza deban sobrevivir a la terminación sobrevivirán a la terminación, incluyendo pero no limitado a las disposiciones de propiedad, exclusiones de garantía, indemnización y limitaciones de responsabilidad.`,
+        hi: `Nos reservamos el derecho de terminar o suspender su acceso al Sitio de inmediato, sin previo aviso ni responsabilidad, por cualquier motivo, incluyendo sin limitación si usted incumple estos Términos.
+
+Tras la terminación, su derecho a usar el Sitio cesará inmediatamente. Todas las disposiciones de estos Términos que por su naturaleza deban sobrevivir a la terminación sobrevivirán a la terminación, incluyendo pero no limitado a las disposiciones de propiedad, exclusiones de garantía, indemnización y limitaciones de responsabilidad.`,
+        it: `Nos reservamos el derecho de terminar o suspender su acceso al Sitio de inmediato, sin previo aviso ni responsabilidad, por cualquier motivo, incluyendo sin limitación si usted incumple estos Términos.
+
+Tras la terminación, su derecho a usar el Sitio cesará inmediatamente. Todas las disposiciones de estos Términos que por su naturaleza deban sobrevivir a la terminación sobrevivirán a la terminación, incluyendo pero no limitado a las disposiciones de propiedad, exclusiones de garantía, indemnización y limitaciones de responsabilidad.`,
       } as Record<Locale, string>,
     },
     {
@@ -482,6 +890,12 @@ Após a rescisão, seu direito de usar o Site cessará imediatamente. Todas as d
         ko: '9. 약관 변경',
         es: '9. Cambios a Estos Términos',
         pt: '9. Alterações nestes Termos',
+        fr: '9. Loi applicable',
+        de: '9. Anwendbares Recht',
+        ru: '9. Применимое право',
+        ar: '9. القانون المنطبق',
+        hi: '9. लागू कानून',
+        it: '9. Legge applicabile',
       } as Record<Locale, string>,
       bodies: {
         en: `We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will make reasonable efforts to provide at least 30 days' notice prior to any new terms taking effect. What constitutes a material change will be determined at our sole discretion.
@@ -502,6 +916,24 @@ Al continuar accediendo o utilizando nuestro Sitio después de que las revisione
         pt: `Reservamo-nos o direito, a nosso exclusivo critério, de modificar ou substituir estes Termos a qualquer momento. Se uma revisão for material, faremos esforços razoáveis para fornecer pelo menos 30 dias de aviso prévio antes da entrada em vigor de quaisquer novos termos. O que constitui uma alteração material será determinado a nosso exclusivo critério.
 
 Ao continuar a acessar ou usar nosso Site após a entrada em vigor de quaisquer revisões, você concorda em ficar vinculado aos Termos revisados. Se você não concordar com os novos Termos, não estará mais autorizado a usar o Site.`,
+        fr: `Nos reservamos el derecho, a nuestra sola discreción, de modificar o reemplazar estos Términos en cualquier momento. Si una revisión es material, haremos esfuerzos razonables para proporcionar al menos 30 días de aviso antes de que los nuevos términos entren en vigencia. Lo que constituye un cambio material se determinará a nuestra sola discreción.
+
+Al continuar accediendo o utilizando nuestro Sitio después de que las revisiones entren en vigencia, usted acepta estar sujeto a los Términos revisados. Si no acepta los nuevos Términos, ya no está autorizado a utilizar el Sitio.`,
+        de: `Nos reservamos el derecho, a nuestra sola discreción, de modificar o reemplazar estos Términos en cualquier momento. Si una revisión es material, haremos esfuerzos razonables para proporcionar al menos 30 días de aviso antes de que los nuevos términos entren en vigencia. Lo que constituye un cambio material se determinará a nuestra sola discreción.
+
+Al continuar accediendo o utilizando nuestro Sitio después de que las revisiones entren en vigencia, usted acepta estar sujeto a los Términos revisados. Si no acepta los nuevos Términos, ya no está autorizado a utilizar el Sitio.`,
+        ru: `Nos reservamos el derecho, a nuestra sola discreción, de modificar o reemplazar estos Términos en cualquier momento. Si una revisión es material, haremos esfuerzos razonables para proporcionar al menos 30 días de aviso antes de que los nuevos términos entren en vigencia. Lo que constituye un cambio material se determinará a nuestra sola discreción.
+
+Al continuar accediendo o utilizando nuestro Sitio después de que las revisiones entren en vigencia, usted acepta estar sujeto a los Términos revisados. Si no acepta los nuevos Términos, ya no está autorizado a utilizar el Sitio.`,
+        ar: `Nos reservamos el derecho, a nuestra sola discreción, de modificar o reemplazar estos Términos en cualquier momento. Si una revisión es material, haremos esfuerzos razonables para proporcionar al menos 30 días de aviso antes de que los nuevos términos entren en vigencia. Lo que constituye un cambio material se determinará a nuestra sola discreción.
+
+Al continuar accediendo o utilizando nuestro Sitio después de que las revisiones entren en vigencia, usted acepta estar sujeto a los Términos revisados. Si no acepta los nuevos Términos, ya no está autorizado a utilizar el Sitio.`,
+        hi: `Nos reservamos el derecho, a nuestra sola discreción, de modificar o reemplazar estos Términos en cualquier momento. Si una revisión es material, haremos esfuerzos razonables para proporcionar al menos 30 días de aviso antes de que los nuevos términos entren en vigencia. Lo que constituye un cambio material se determinará a nuestra sola discreción.
+
+Al continuar accediendo o utilizando nuestro Sitio después de que las revisiones entren en vigencia, usted acepta estar sujeto a los Términos revisados. Si no acepta los nuevos Términos, ya no está autorizado a utilizar el Sitio.`,
+        it: `Nos reservamos el derecho, a nuestra sola discreción, de modificar o reemplazar estos Términos en cualquier momento. Si una revisión es material, haremos esfuerzos razonables para proporcionar al menos 30 días de aviso antes de que los nuevos términos entren en vigencia. Lo que constituye un cambio material se determinará a nuestra sola discreción.
+
+Al continuar accediendo o utilizando nuestro Sitio después de que las revisiones entren en vigencia, usted acepta estar sujeto a los Términos revisados. Si no acepta los nuevos Términos, ya no está autorizado a utilizar el Sitio.`,
       } as Record<Locale, string>,
     },
     {
@@ -513,6 +945,12 @@ Ao continuar a acessar ou usar nosso Site após a entrada em vigor de quaisquer 
         ko: '11. 연락처 정보',
         es: '11. Información de Contacto',
         pt: '11. Informações de Contato',
+        fr: '10. Informations de contact',
+        de: '10. Kontaktinformationen',
+        ru: '10. Контактная информация',
+        ar: '10. معلैمات الاتصال',
+        hi: '10. संपर्क जानकारी',
+        it: '10. Informazioni di contatto',
       } as Record<Locale, string>,
       bodies: {
         en: `If you have any questions about these Terms, please contact us at:
@@ -545,6 +983,36 @@ Haremos esfuerzos razonables para responder a su consulta dentro de un plazo raz
 - E-mail: support@toolconv.com
 
 Faremos esforços razoáveis para responder à sua consulta dentro de um prazo razoável.`,
+        fr: `Si tiene alguna pregunta sobre estos Términos, contáctenos en:
+
+- Correo electrónico: support@toolconv.com
+
+Haremos esfuerzos razonables para responder a su consulta dentro de un plazo razonable.`,
+        de: `Si tiene alguna pregunta sobre estos Términos, contáctenos en:
+
+- Correo electrónico: support@toolconv.com
+
+Haremos esfuerzos razonables para responder a su consulta dentro de un plazo razonable.`,
+        ru: `Si tiene alguna pregunta sobre estos Términos, contáctenos en:
+
+- Correo electrónico: support@toolconv.com
+
+Haremos esfuerzos razonables para responder a su consulta dentro de un plazo razonable.`,
+        ar: `Si tiene alguna pregunta sobre estos Términos, contáctenos en:
+
+- Correo electrónico: support@toolconv.com
+
+Haremos esfuerzos razonables para responder a su consulta dentro de un plazo razonable.`,
+        hi: `Si tiene alguna pregunta sobre estos Términos, contáctenos en:
+
+- Correo electrónico: support@toolconv.com
+
+Haremos esfuerzos razonables para responder a su consulta dentro de un plazo razonable.`,
+        it: `Si tiene alguna pregunta sobre estos Términos, contáctenos en:
+
+- Correo electrónico: support@toolconv.com
+
+Haremos esfuerzos razonables para responder a su consulta dentro de un plazo razonable.`,
       } as Record<Locale, string>,
     },
   ],
@@ -558,6 +1026,12 @@ const metaDescriptions: Record<Locale, string> = {
   ko: 'UnitConvert 이용약관 — 무료 온라인 단위 변환기 도구 사용을 규율하는 조건, 면책 조항 및 책임 제한을 알아보세요.',
   es: 'Términos de Servicio de UnitConvert — Comprenda los términos que rigen el uso de nuestras herramientas gratuitas de conversión de unidades en línea, incluyendo exenciones de responsabilidad y limitaciones.',
   pt: 'Termos de Serviço do UnitConvert — Entenda os termos que regem o uso de nossas ferramentas gratuitas de conversão de unidades online, incluindo isenções de responsabilidade e limitações.',
+  fr: 'Conditions d’utilisation de UnitConvert - Comprenez les conditions régissant l’utilisation de nos outils gratuits de conversion d’unités en ligne, y compris les exclusions de garantie et les limitations de responsabilité.',
+  de: 'Nutzungsbedingungen von UnitConvert - Verstehen Sie die Bedingungen, die die Nutzung unserer kostenlosen Online-Einheitenumrechnungs-Tools regeln, einschließlich Gewährleistungsverzicht und Haftungsbeschränkungen.',
+  ru: 'Условия использования UnitConvert - Ознакомьтесь с условиями, регулирующими использование наших бесплатных онлайн-инструментов для конвертации единиц, включая отказ от гарантий и ограничения ответственности.',
+  ar: 'شروط خدمة UnitConvert - تعرف على الشروط التي تحكم استخدام أدوات تحويل الوحدات المجانية عبر الإنترنت، بما في ذلك إخلاء المسؤولية وحدودها.',
+  hi: 'UnitConvert सेवा शर्तें - हमारे मुफ्त ऑनलाइन यूनिट कन्वर्टर टूल के उपयोग को नियंत्रित करने वाली शर्तों को जानें।',
+  it: 'Termini di Servizio di UnitConvert - Comprendete i termini che regolano l’uso dei nostri strumenti gratuiti di conversione di unità online, inclusa l’esclusione di garanzie e le limitazioni di responsabilità.',
 };
 
 export function generateStaticParams() {

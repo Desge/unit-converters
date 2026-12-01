@@ -22,6 +22,19 @@ export default function HomePage({ params }: { params: { locale: string } }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(generateWebSiteSchema(locale)) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            name: 'UnitConvert',
+            url: 'https://unit.toolconv.com',
+            logo: 'https://unit.toolconv.com/og-image.svg',
+            sameAs: []
+          })
+        }}
+      />
 
       {/* Hero */}
       <section className="text-center mb-16">
@@ -47,6 +60,9 @@ export default function HomePage({ params }: { params: { locale: string } }) {
       </section>
 
       {/* Category Grid */}
+      <h2 className="text-2xl font-bold mb-6 text-center">
+        {locale === 'zh' ? '单位换算分类' : locale === 'ja' ? '単位変換カテゴリ' : locale === 'ko' ? '단위 변환 카테고리' : locale === 'es' ? 'Categorías de Conversión' : locale === 'pt' ? 'Categorias de Conversão' : 'Unit Conversion Categories'}
+      </h2>
       <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {CATEGORIES.map(cat => {
           const pairCount = ALL_PAIRS.filter(p => p.categoryKey === cat.key).length;

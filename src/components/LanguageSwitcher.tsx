@@ -26,12 +26,12 @@ export default function LanguageSwitcher({ currentLocale }: Props) {
   }, []);
 
   function switchTo(locale: Locale) {
-    // 保存用户偏好到 localStorage + cookie
+    // 保存用户偏好到 localStorage + 共享 cookie（跨子域）
     //   - localStorage: 客户端 JS 语言检测使用
-    //   - cookie: Cloudflare Pages 边缘 Worker 使用（免去客户端重定向）
+    //   - cookie (domain=.toolconv.com): 所有子域共享语言偏好
     try {
       localStorage.setItem('locale', locale);
-      document.cookie = `locale=${locale};path=/;max-age=31536000;SameSite=Lax`;
+      document.cookie = `toolconv_lang=${locale};domain=.toolconv.com;path=/;max-age=31536000;SameSite=Lax`;
     } catch { /* ignore */ }
     window.location.href = `/${locale}${currentPath}`;
   }

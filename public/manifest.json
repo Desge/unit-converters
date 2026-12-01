@@ -2,14 +2,17 @@
   "name": "UnitConvert — Free Online Unit Converter",
   "short_name": "UnitConvert",
   "description": "Convert length, weight, temperature, area, volume, speed, data, time, currency & more — instantly in your browser.",
-  "start_url": "/en/",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#7c3aed",
   "orientation": "portrait-primary",
   "icons": [
-    { "src": "/og-image.svg", "type": "image/svg+xml", "sizes": "any" },
-    { "src": "/og-image.png", "type": "image/png", "sizes": "512x512" }
+    { "src": "/favicon-192x192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/favicon-32x32.png", "type": "image/png", "sizes": "32x32" },
+    { "src": "/og-image.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "/og-image.svg", "type": "image/svg+xml", "sizes": "any" }
   ],
   "categories": ["utilities", "productivity"],
   "lang": "en"

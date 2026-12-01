@@ -1,3 +1,5 @@
+'use client';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { LOCALES } from '@/lib/conversions';
 import type { Locale } from '@/lib/conversions';
@@ -9,14 +11,24 @@ const labels: Record<Locale, { title: string; desc: string; backHome: string }> 
   ko: { title: '페이지를 찾을 수 없습니다', desc: '찾으시는 페이지가 존재하지 않거나 이동되었습니다.', backHome: '홈으로 돌아가기' },
   es: { title: 'Página no encontrada', desc: 'La página que buscas no existe o ha sido movida.', backHome: 'Volver al inicio' },
   pt: { title: 'Página não encontrada', desc: 'A página que você procura não existe ou foi movida.', backHome: 'Voltar ao início' },
+  fr: { title: 'Page non trouvée', desc: 'La page que vous recherchez n\'existe pas ou a été déplacée.', backHome: 'Retour à l\'accueil' },
+  de: { title: 'Seite nicht gefunden', desc: 'Die gesuchte Seite existiert nicht oder wurde verschoben.', backHome: 'Zurück zur Startseite' },
+  ru: { title: 'Страница не найдена', desc: 'Страница, которую вы ищете, не существует или была перемещена.', backHome: 'Вернуться на главную' },
+  ar: { title: 'الصفحة غير موجودة', desc: 'الصفحة التي تبحث عنها غير موجودة أو تم نقلها.', backHome: 'العودة إلى الصفحة الرئيسية' },
+  hi: { title: 'पृष्ठ नहीं मिला', desc: 'आप जिस पृष्ठ की तलाश कर रहे हैं वह मौजूद नहीं है या स्थानांतरित कर दिया गया है।', backHome: 'होम पर वापस जाएं' },
+  it: { title: 'Pagina non trovata', desc: 'La pagina che stai cercando non esiste o è stata spostata.', backHome: 'Torna alla home' },
 };
 
 export default function NotFound() {
-  // Try to detect locale from URL path
-  const pathLocale = typeof window !== 'undefined' 
-    ? window.location.pathname.split('/')[1] as Locale
-    : 'en';
-  const locale = LOCALES.includes(pathLocale) ? pathLocale : 'en';
+  const [locale, setLocale] = useState<Locale>('en');
+
+  useEffect(() => {
+    const pathLocale = window.location.pathname.split('/')[1] as Locale;
+    if (LOCALES.includes(pathLocale)) {
+      setLocale(pathLocale);
+    }
+  }, []);
+
   const t = labels[locale];
 
   return (

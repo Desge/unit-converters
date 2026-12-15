@@ -1,43 +1,91 @@
 // ============================================================
-// Cloudflare Pages Edge Worker — Language Detection
-// Runs at the CDN edge before any static asset is served.
-// Detects Accept-Language header and issues 302 redirect.
+// Cloudflare Pages 边缘语言路由 Worker（配合 _routes.json 仅拦截根路径 /）
+// 优先级：toolconv_lang Cookie > 旧版 locale Cookie > Accept-Language > en
+// 其余所有静态资源与 SEO 文件直走 Cloudflare Pages 静态层与 _headers
 // ============================================================
 
-const SUPPORTED = ['zh', 'ja', 'ko', 'es', 'pt', 'en'];
+export const SUPPORTED_LOCALES = [
+  'en',
+  'zh',
+  'ja',
+  'ko',
+  'es',
+  'pt',
+  'fr',
+  'de',
+  'ru',
+  'ar',
+  'hi',
+  'it',
+];
 
-function detectLocale(request) {
-  // Check cookie first (user preference set by LanguageSwitcher)
+const SUPPORTED_SET = new Set(SUPPORTED_LOCALES);
+
+/**
+ * 从请求头中检测用户首选语言。
+ */
+export function detectLocale(request) {
   const cookieHeader = request.headers.get('Cookie') || '';
-  const cookieMatch = cookieHeader.match(/(?:^|;\s*)locale=([a-z]{2})(?:;|$)/);
-  if (cookieMatch && SUPPORTED.includes(cookieMatch[1])) {
-    return cookieMatch[1];
+
+  // 1. 优先读取跨子域共享 Cookie（与 LanguageSwitcher / layout 一致）
+  const sharedMatch = cookieHeader.match(/(?:^|;\s*)toolconv_lang=([a-z]{2})(?:;|$)/i);
+  if (sharedMatch) {
+    const lang = sharedMatch[1].toLowerCase();
+    if (SUPPORTED_SET.has(lang)) return lang;
   }
 
-  // Parse Accept-Language header
-  // Example: "zh-CN,zh;q=0.9,en;q=0.8,ja;q=0.7"
+  // 2. 兼容旧版 locale Cookie
+  const legacyMatch = cookieHeader.match(/(?:^|;\s*)locale=([a-z]{2})(?:;|$)/i);
+  if (legacyMatch) {
+    const lang = legacyMatch[1].toLowerCase();
+    if (SUPPORTED_SET.has(lang)) return lang;
+  }
+
+  // 3. 按 q 权重降序解析 Accept-Language
   const acceptLang = request.headers.get('Accept-Language') || '';
-  for (const part of acceptLang.split(',')) {
-    const base = part.trim().split(';')[0].split('-')[0].toLowerCase();
-    if (SUPPORTED.includes(base)) {
-      return base;
-    }
+  const candidates = acceptLang
+    .split(',')
+    .map((part, index) => {
+      const [tag, ...params] = part.trim().split(';');
+      const base = (tag || '').trim().split('-')[0].toLowerCase();
+      let q = 1;
+      for (const param of params) {
+        const [k, v] = param.trim().split('=');
+        if (k === 'q' && v !== undefined) {
+          const parsed = Number.parseFloat(v);
+          if (!Number.isNaN(parsed)) q = parsed;
+        }
+      }
+      return { base, q, index };
+    })
+    .filter((item) => item.q > 0 && SUPPORTED_SET.has(item.base))
+    .sort((a, b) => b.q - a.q || a.index - b.index);
+
+  if (candidates.length > 0) {
+    return candidates[0].base;
   }
 
-  return 'en'; // default
+  return 'en';
 }
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // Only intercept the root path
+    // 仅拦截根路径 /，其余路径（robots.txt、sitemap*、ads.txt、12 语言子路径等）直接放行
     if (url.pathname === '/' || url.pathname === '') {
       const locale = detectLocale(request);
-      return Response.redirect(new URL(`/${locale}/`, request.url), 302);
+      const target = new URL(`/${locale}/${url.search}`, url.origin);
+      return new Response(null, {
+        status: 302,
+        headers: {
+          Location: target.toString(),
+          'Cache-Control': 'no-store',
+          Vary: 'Accept-Language, Cookie',
+        },
+      });
     }
 
-    // All other requests pass through to static assets
     return env.ASSETS.fetch(request);
   },
 };

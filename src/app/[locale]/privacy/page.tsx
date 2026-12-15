@@ -11,6 +11,12 @@ const pageContent = {
     ko: '개인정보처리방침',
     es: 'Política de Privacidad',
     pt: 'Política de Privacidade',
+    fr: 'Politique de Confidentialité',
+    de: 'Datenschutzrichtlinie',
+    ru: 'Политика конфиденциальности',
+    ar: 'سياسة الخصوصية',
+    hi: 'गोपनीयता नीति',
+    it: 'Informativa sulla Privacy',
   } as Record<Locale, string>,
   lastUpdated: {
     en: 'Last updated: June 1, 2025',
@@ -19,6 +25,12 @@ const pageContent = {
     ko: '최종 업데이트: 2025년 6월 1일',
     es: 'Última actualización: 1 de junio de 2025',
     pt: 'Última atualização: 1 de junho de 2025',
+    fr: 'Dernière mise à jour : 1er juin 2025',
+    de: 'Zuletzt aktualisiert: 1. Juni 2025',
+    ru: 'Последнее обновление: 1 июня 2025 г.',
+    ar: 'آخر تحديث: 1 يونيو 2025',
+    hi: 'अंतिम अपडेट: 1 जून 2025',
+    it: 'Ultimo aggiornamento: 1 giugno 2025',
   } as Record<Locale, string>,
   sections: [
     {
@@ -30,6 +42,12 @@ const pageContent = {
         ko: '1. 소개',
         es: '1. Introducción',
         pt: '1. Introdução',
+        fr: '1. Introduction',
+        de: '1. Einleitung',
+        ru: '1. Введение',
+        ar: '1. المقدمة',
+        hi: '1. परिचय',
+        it: '1. Introduzione',
       } as Record<Locale, string>,
       bodies: {
         en: `At {siteName}, we take your privacy seriously. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website {domain} (the "Site"). Please read this Privacy Policy carefully. By accessing or using the Site, you acknowledge that you have read, understood, and agree to be bound by all the terms of this Privacy Policy. If you do not agree with our policies and practices, please do not use the Site.`,
@@ -38,6 +56,12 @@ const pageContent = {
         ko: `{siteName}은(는) 귀하의 개인정보를 중요하게 생각합니다. 본 개인정보처리방침은 귀하가 당사 웹사이트 {domain}("사이트")을 방문할 때 귀하의 정보를 수집, 사용, 공개 및 보호하는 방법을 설명합니다. 본 개인정보처리방침을 주의 깊게 읽어주시기 바랍니다. 사이트에 접속하거나 사용함으로써 귀하는 본 개인정보처리방침의 모든 조건을 읽고, 이해하며, 이에 구속되는 것에 동의한 것으로 간주됩니다.`,
         es: `En {siteName}, nos tomamos su privacidad en serio. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y protegemos su información cuando visita nuestro sitio web {domain} (el "Sitio"). Lea atentamente esta Política de Privacidad. Al acceder o utilizar el Sitio, usted reconoce que ha leído, comprendido y acepta estar sujeto a todos los términos de esta Política de Privacidad.`,
         pt: `No {siteName}, levamos a sua privacidade a sério. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você visita nosso site {domain} (o "Site"). Leia esta Política de Privacidade cuidadosamente. Ao acessar ou usar o Site, você reconhece que leu, compreendeu e concorda em ficar vinculado a todos os termos desta Política de Privacidade.`,
+        fr: `À {siteName}, nous prenons votre vie privée au sérieux. Cette Politique de Confidentialité explique comment nous collectons, utilisons, divulguons et protégeons vos informations lorsque vous visitez notre site web {domain} (le Site). Veuillez lire attentivement cette Politique de Confidentialité. En accédant ou en utilisant le Site, vous reconnaissez avoir lu, compris et accepté d’être lié par tous les termes de cette Politique de Confidentialité. Si vous n’acceptez pas nos politiques et pratiques, veuillez ne pas utiliser le Site.`,
+        de: `Bei {siteName} nehmen wir Ihre Privatsphäre ernst. Diese Datenschutzrichtlinie erklärt, wie wir Ihre Informationen erheben, nutzen, offenlegen und schützen, wenn Sie unsere Website {domain} (die Site) besuchen. Bitte lesen Sie diese Datenschutzrichtlinie sorgfältig. Durch den Zugriff oder die Nutzung der Site erkennen Sie an, dass Sie alle Bedingungen dieser Datenschutzrichtlinie gelesen, verstanden und akzeptiert haben. Wenn Sie mit unseren Richtlinien und Praktiken nicht einverstanden sind, nutzen Sie die Site bitte nicht.`,
+        ru: `В {siteName} мы серьезно относимся к вашей конфиденциальности. Эта Политика конфиденциальности объясняет, как мы собираем, используем, раскрываем и защищаем вашу информацию при посещении нашего веб-сайта {domain} (Сайт). Пожалуйста, внимательно прочтите данную Политику конфиденциальности. Получая доступ к Сайту или используя его, вы подтверждаете, что прочитали, поняли и согласны соблюдать все условия данной Политики конфиденциальности. Если вы не согласны с нашими политиками и практиками, пожалуйста, не используйте Сайт.`,
+        ar: `في {siteName}، نأخذ خصوصيتك على محمل الجد. توضح سياسة الخصوصية هذه كيف نجمع ونستخدم ونحمي معلوماتك عند زيارة موقعنا {domain} (الموقع). يرجى قراءة سياسة الخصوصية هذه بعناية. بالدخول إلى الموقع أو استخدامه، فإنك تقر بأنك قد قرأت وفهمت ووافقت على الالتزام بجميع شروط سياسة الخصوصية هذه. إذا كنت لا توافق على سياساتنا وممارساتنا، يرجى عدم استخدام الموقع.`,
+        hi: `{siteName} में, हम आपकी गोपनीयता को गंभीरता से लेते हैं। यह गोपनीयता नीति बताती है कि जब आप हमारी वेबसाइट {domain} (साइट) पर विजिट करते हैं, तो हम आपकी जानकारी को कैसे एकत्र, उपयोग, प्रकट और सुरक्षित करते हैं। कृपया इस गोपनीयता नीति को ध्यानपूर्वक पढ़ें। साइट को एक्सेस करने या उपयोग करने से, आप स्वीकार करते हैं कि आपने इस गोपनीयता नीति के सभी शर्तों को पढ़ा, समझा और उनसे बंधने को स्वीकार किया है। यदि आप हमारी नीतियों और प्रथामों से सहमत नहीं हैं, तो कृपया साइट का उपयोग न करें।`,
+        it: `In {siteName}, prendiamo la vostra privacy seriamente. Questa Informativa sulla Privacy spiega come raccogliamo, utilizziamo, divulghiamo e proteggiamo le vostre informazioni quando visitate il nostro sito web {domain} (il Sito). Si prega di leggere attentamente questa Informativa sulla Privacy. Accedendo o utilizzando il Sito, l’utente riconosce di aver letto, compreso e accettato di essere vincolato da tutti i termini di questa Informativa sulla Privacy. Se non si accettano le nostre politiche e pratiche, si prega di non utilizzare il Sito.`,
       } as Record<Locale, string>,
     },
     {
@@ -49,6 +73,12 @@ const pageContent = {
         ko: '2. 수집하는 정보',
         es: '2. Información que Recopilamos',
         pt: '2. Informações que Coletamos',
+        fr: '2. Informations que nous collectons',
+        de: '2. Von uns erhobene Informationen',
+        ru: '2. Собираемая нами информация',
+        ar: '2. المعلومات التي نجمعها',
+        hi: '2. हमारे द्वारा एकत्र की गई जानकारी',
+        it: '2. Informazioni che raccogliamo',
       } as Record<Locale, string>,
       bodies: {
         en: `We may collect certain information automatically when you visit our Site. This includes your IP address, browser type, operating system, referring URLs, device type, and browsing behavior such as pages visited, time spent on pages, and interactions with the converter tool. This information is collected through cookies, web beacons, and similar tracking technologies as described in the "Cookies and Third-Party Tracking" section below.
@@ -81,6 +111,66 @@ Si se comunica con nosotros por correo electrónico o mediante un formulario de 
 NÃO coletamos, armazenamos ou processamos quaisquer dados pessoais que você insira na ferramenta de conversão de unidades. Todas as conversões são realizadas localmente no seu navegador. Não exigimos registro de conta e não coletamos nomes, endereços de e-mail, endereços postais ou informações de pagamento através do uso normal do Site.
 
 Se você entrar em contato conosco por e-mail ou formulário de contato, coletaremos as informações que você fornecer voluntariamente, como seu nome e endereço de e-mail, exclusivamente para responder à sua consulta.`,
+        fr: `Nous pouvons collecter automatiquement certaines informations lorsque vous visitez le Site, y compris :
+
+- Votre adresse IP (anonymisée/tronquée conformément aux exigences locales)
+- Le type et la version de votre navigateur
+- Votre système d’exploitation et le type d’appareil
+- Les pages que vous consultez sur le Site et la durée de votre visite
+- Les données de référent (comment vous avez accédé au Site)
+- Les données de clic et d’interaction
+
+Ces informations sont collectées automatiquement par le biais de cookies, de balises Web et de technologies similaires. Nous utilisons Vercel Analytics, qui fournit des analyses anonymisées du site conformément aux réglementations en matière de confidentialité. Nous ne collectons pas de nom, d’adresse e-mail, de numéro de téléphone ou d’autres informations permettant de vous identifier directement, sauf si vous nous contactez volontairement par e-mail.`,
+        de: `Wir können automatisch bestimmte Informationen erfassen, wenn Sie die Site besuchen, darunter:
+
+- Ihre IP-Adresse (anonymisiert/verkürzt gemäß lokalen Anforderungen)
+- Ihren Browsertyp und die Version
+- Ihr Betriebssystem und Gerätetyp
+- Die von Ihnen auf der Site besuchten Seiten und die Dauer Ihres Besuchs
+- Referrer-Daten (wie Sie auf die Site gelangt sind)
+- Klick- und Interaktionsdaten
+
+Diese Informationen werden automatisch mittels Cookies, Web-Beacons und ähnlichen Technologien erfasst. Wir verwenden Vercel Analytics, das anonymisierte Site-Analysen in Übereinstimmung mit Datenschutzvorschriften bereitstellt. Wir erfassen keinen Namen, keine E-Mail-Adresse, keine Telefonnummer oder andere direkt identifizierbare Informationen, es sei denn, Sie kontaktieren uns freiwillig per E-Mail.`,
+        ru: `Мы можем автоматически собирать определённую информацию при посещении Вами Сайта, включая:
+
+- Ваш IP-адрес (анонимизирован/усечён в соответствии с местными требованиями)
+- Тип и версию Вашего браузера
+- Вашу операционную систему и тип устройства
+- Страницы, которые Вы посещаете на Сайте, и продолжительность Вашего визита
+- Данные реферала (как Вы попали на Сайт)
+- Данные о кликах и взаимодействии
+
+Эта информация собирается автоматически с помощью файлов cookie, веб-маяков и аналогичных технологий. Мы используем Vercel Analytics, который предоставляет анонимизированную аналитику сайта в соответствии с нормативными актами о конфиденциальности. Мы не собираем имя, адрес электронной почты, номер телефона или другую информацию, позволяющую непосредственно Вас идентифицировать, за исключением случаев, когда Вы добровольно связываетесь с нами по электронной почте.`,
+        ar: `قد نجمع تلقائيًا معلومات معينة عند زيارة الموقع، بما في ذلك:
+
+- عنوان IP الخاص بك (مجهول/مقتطع وفقًا للمتطلبات المحلية)
+- نوع متصفحك وإصداره
+- نظام التشغيل ونوع الجهاز
+- الصفحات التي تزورها على الموقع ومدة زيارتك
+- بيانات الإحالة (كيف وصلت إلى الموقع)
+- بيانات النقر والتفاعل
+
+تُجمع هذه المعلومات تلقائيًا عبر ملفات تعريف الارتباط والعلامات المرجعية والتقنيات المماثلة. نستخدم Vercel Analytics، الذي يوفر تحليلات مجهولة للموقع وفقًا لللوائح المتعلقة بالخصوصية. لا نجمع اسمًا أو عنوان بريد إلكتروني أو رقم هاتف أو معلومات أخرى تُحددك مباشرةً، إلا إذا تواصلت معنا طوعًا عبر البريد الإلكتروني.`,
+        hi: `जब आप साइट की विजिट करते हैं तो हम कुछ जानकारी स्वचालित रूप से एकत्र कर सकते हैं, जिसमें शामिल हैं:
+
+- आपका IP पता (स्थानीय आवश्यकताओं के अनुसार अगोणीकृत/कटौता)
+- आपके ब्राउज़र का प्रकार और संस्करण
+- आपका ऑपरेटिंग सिस्टम और डिवाइस प्रकार
+- साइट पर आपके द्वारा देखी गई पृष्ठें और आपकी विजिट की अवधि
+- रेफरर डेटा (आप साइट तक कैसे पहुँचे)
+- क्लिक और इंटरैक्शन डेटा
+
+यह जानकारी स्वचालित रूप से कुकीज़, वेब बीकन और समान तकनीकों के माध्यम से एकत्र की जाती है। हम Vercel Analytics का उपयोग करते हैं, जो गोपनीयता नियमों कअनुसार अगोणीकृत साइट विश्लेषण प्रदान करता है। हम नाम, ईमेल पता, फोन नंबर या अन्य सीधे पहचान योग्य जानकारी एकत्र नहीं करते, जब तक कि आप स्वेच्छा से ईमेल द्वारा संपर्क नहीं करते।`,
+        it: `Potremmo raccogliere automaticamente alcune informazioni quando visitate il Sito, tra cui:
+
+- Il vostro indirizzo IP (anonimizzato/troncato secondo le normative locali)
+- Il tipo e la versione del browser
+- Il sistema operativo e il tipo di dispositivo
+- Le pagine visitate sul Sito e la durata della visita
+- I dati di riferimento (come siete arrivati al Sito)
+- I dati di clic e interazione
+
+Queste informazioni vengono raccolte automaticamente tramite cookie, web beacon e tecnologie simili. Utilizziamo Vercel Analytics, che fornisce analisi anonimizzate del sito conformemente alle normative sulla privacy. Non raccogliamo nome, indirizzo e-mail, numero di telefono o altre informazioni che vi identificano direttamente, a meno che non ci contattiate volontariamente via e-mail.`,
       } as Record<Locale, string>,
     },
     {
@@ -92,6 +182,12 @@ Se você entrar em contato conosco por e-mail ou formulário de contato, coletar
         ko: '3. 쿠키 및 타사 추적',
         es: '3. Cookies y Seguimiento de Terceros',
         pt: '3. Cookies e Rastreamento de Terceiros',
+        fr: '3. Cookies et suivi tiers',
+        de: '3. Cookies und Drittanbieter-Tracking',
+        ru: '3. Файлы cookie и отслеживание третьими сторонами',
+        ar: '3. ملفات تعريف الارتباط والتتبع من طرف ثالث',
+        hi: '3. कुकीज़ और तृतीय-पक्ष ट्रैकिंग',
+        it: '3. Cookie e tracciamento di terze parti',
       } as Record<Locale, string>,
       bodies: {
         en: `Our Site uses cookies and similar tracking technologies to enhance your browsing experience, analyze site traffic, and serve personalized advertisements.
@@ -202,6 +298,102 @@ Outros fornecedores terceirizados, incluindo redes de anúncios e provedores de 
 
 Gerenciamento de Cookies
 A maioria dos navegadores da web permite que você controle cookies por meio de suas configurações. Você pode configurar seu navegador para recusar cookies ou alertá-lo quando cookies estiverem sendo enviados. Observe que, se você desabilitar os cookies, alguns recursos do Site podem não funcionar corretamente.`,
+        fr: `Notre Site utilise des cookies et des technologies de suivi similaires pour améliorer votre expérience de navigation, analyser le trafic du site et diffuser des publicités personnalisées. Nous utilisons les types de cookies suivants :
+
+- Cookies essentiels : Ces cookies sont nécessaires au bon fonctionnement du Site. Ils permettent des fonctionnalités de base telles que la navigation et l’accès aux zones sécurisées.
+- Cookies analytiques : Ces cookies nous aident à comprendre comment les visiteurs interagissent avec le Site en collectant et en signalant des informations de manière anonyme.
+- Cookies publicitaires : Ces cookies sont utilisés pour diffuser des publicités plus pertinentes pour vous et vos intérêts.
+
+Google AdSense et cookies tiers
+Nous utilisons Google AdSense, un service publicitaire tiers fourni par Google LLC, pour afficher des publicités sur notre Site. Google AdSense utilise des cookies (y compris le cookie DoubleClick) pour diffuser des annonces en fonction de vos visites antérieures sur notre Site ou sur d’autres sites Web.
+
+Vous pouvez refuser la publicité personnalisée en visitant les paramètres des annonces Google à l’adresse https://www.google.com/settings/ads. Vous pouvez également refuser les cookies tiers utilisés pour la publicité basée sur les intérêts en visitant la page de désinscription de la Network Advertising Initiative à l’adresse https://optout.networkadvertising.org/.
+
+Fournisseurs tiers
+D’autres fournisseurs tiers, y compris les réseaux publicitaires et les fournisseurs d’analyses, peuvent également utiliser des cookies, des balises Web ou des technologies similaires pour collecter des informations sur vos activités de navigation sur différents sites Web au fil du temps.
+
+Gestion des cookies
+La plupart des navigateurs Web vous permettent de contrôler les cookies via leurs paramètres. Vous pouvez configurer votre navigateur pour refuser les cookies ou vous avertir lorsque des cookies sont envoyés. Veuillez noter que si vous désactivez les cookies, certaines fonctionnalités du Site peuvent ne pas fonctionner correctement.`,
+        de: `Unsere Site verwendet Cookies und ähnliche Tracking-Technologien, um Ihr Surferlebnis zu verbessern, den Site-Traffic zu analysieren und personalisierte Werbung auszuliefern. Wir verwenden folgende Arten von Cookies:
+
+- Essentielle Cookies: Diese Cookies sind für das ordnungsgemäße Funktionieren der Site erforderlich. Sie ermöglichen grundlegende Funktionen wie die Seitennavigation und den Zugriff auf gesicherte Bereiche.
+- Analyse-Cookies: Diese Cookies helfen uns zu verstehen, wie Besucher mit der Site interagieren, indem sie Informationen anonym sammeln und melden.
+- Werbe-Cookies: Diese Cookies werden verwendet, um Werbung auszuliefern, die für Sie und Ihre Interessen relevanter ist.
+
+Google AdSense und Drittanbieter-Cookies
+Wir verwenden Google AdSense, einen von Google LLC bereitgestellten Werbedienst, um Werbung auf unserer Site anzuzeigen. Google AdSense verwendet Cookies (einschließlich des DoubleClick-Cookies), um Anzeigen basierend auf Ihren früheren Besuchen auf unserer Site oder anderen Websites auszuliefern.
+
+Sie können personalisierte Werbung deaktivieren, indem Sie die Google Ads-Einstellungen unter https://www.google.com/settings/ads besuchen. Alternativ können Sie sich von Drittanbieter-Cookies für interessenbasierte Werbung auf der Opt-out-Seite der Network Advertising Initiative unter https://optout.networkadvertising.org/ abmelden.
+
+Drittanbieter
+Andere Drittanbieter, einschließlich Werbenetzwerke und Analyseanbieter, können ebenfalls Cookies, Web-Beacons oder ähnliche Technologien verwenden, um Informationen über Ihre Surfaktivitäten auf verschiedenen Websites im Laufe der Zeit zu sammeln.
+
+Cookie-Verwaltung
+Die meisten Webbrowser ermöglichen es Ihnen, Cookies über ihre Einstellungen zu steuern. Sie können Ihren Browser so einstellen, dass er Cookies ablehnt oder Sie benachrichtigt, wenn Cookies gesendet werden. Bitte beachten Sie, dass bei deaktivierten Cookies einige Funktionen der Site möglicherweise nicht ordnungsgemäß funktionieren.`,
+        ru: `Наш Сайт использует файлы cookie и аналогичные технологии отслеживания для улучшения вашего опыта просмотра, анализа трафика сайта и показа персонализированной рекламы. Мы используем следующие типы файлов cookie:
+
+- Основные cookie: Эти файлы cookie необходимы для надлежащей работы Сайта. Они обеспечивают базовые функции, такие как навигация по страницам и доступ к защищённым разделам.
+- Аналитические cookie: Эти файлы cookie помогают нам понять, как посетители взаимодействуют со Сайтом, собирая и сообщая информацию анонимно.
+- Рекламные cookie: Эти файлы cookie используются для показа рекламы, более соответствующей вашим интересам.
+
+Google AdSense и сторонние cookie
+Мы используем Google AdSense — стороннюю рекламную службу от Google LLC — для показа рекламы на нашем Сайте. Google AdSense использует cookie (включая cookie DoubleClick) для показа рекламы на основе ваших предыдущих посещений нашего Сайта или других веб-сайтов.
+
+Вы можете отказаться от персонализированной рекламы, посетив настройки рекламы Google по адресу https://www.google.com/settings/ads. Вы также можете отключить сторонние cookie для интерес-ориентированной рекламы на странице отписки Network Advertising Initiative по адресу https://optout.networkadvertising.org/.
+
+Сторонние поставщики
+Другие сторонние поставщики, включая рекламные сети и поставщиков аналитики, также могут использовать cookie, веб-маяки или аналогичные технологии для сбора информации о вашей активности в интернете на различных сайтах.
+
+Управление cookie
+Большинство веб-браузеров позволяют управлять cookie через настройки. Вы можете настроить браузер на отключение cookie или на уведомление об их отправке. Обратите внимание, что при отключении cookie некоторые функции Сайта могут не работать.`,
+        ar: `يستخدم موقعنا ملفات تعريف الارتباط وتقنيات التتبع المماثلة لتحسين تجربة التصفح وتحليل حركة المرور وعرض الإعلانات المخصصة. نستخدم الأنواع التالية من ملفات تعريف الارتباط:
+
+- ملفات تعريف الارتباط الأساسية: ضرورية لعمل الموقع بشكل صحيح. تمكّن الميزات الأساسية مثل التنقل والوصول إلى المناطق الآمنة.
+- ملفات تعريف الارتباط التحليلية: تساعدنا في فهم كيفية تفاعل الزوار مع الموقع بجمع المعلومات والإبلاغ عنها بشكل مجهول.
+- ملفات تعريف الارتباط الإعلانية: تُستخدم لعرض إعلانات أكثر ملاءمة لك ولاهتماماتك.
+
+Google AdSense وملفات تعريف الارتباط من طرف ثالث
+نستخدم Google AdSense، خدمة إعلانية من طرف ثالث مقدمة من Google LLC، لعرض الإعلانات على موقعنا. يستخدم Google AdSense ملفات تعريف الارتباط (بما في ذلك ملف تعريف الارتباط DoubleClick) لعرض الإعلانات بناءً على زياراتك السابقة لموقعنا أو مواقع أخرى.
+
+يمكنك إلغاء الإعلانات المخصصة عبر إعدادات إعلانات Google على https://www.google.com/settings/ads. يمكنك أيضًا إلغاء ملفات تعريف الارتباط من طرف ثالث عبر https://optout.networkadvertising.org/.
+
+مزودون أطراف ثالثة
+قد يستخدم مزودون أخرون من أطراف ثالثة ملفات تعريف الارتباط والعلامات المرجعية والتقنيات المماثلة لجمع معلومات عن نشاطك التصفحي عبر مواقع مختلفة.
+
+إدارة ملفات تعريف الارتباط
+تتيح معظم المتصفحات التحكم في ملفات تعريف الارتباط عبر إعداداتها. يمكنك ضبط المتصفح لرفض ملفات تعريف الارتباط أو التنبيه عند إرسالها. يرجى ملاحظة أن تعطيل ملفات تعريف الارتباط قد يؤثر على عمل بعض ميزات الموقع.`,
+        hi: `हमारा साइट कुकीज़ और समान ट्रैकिंग तकनीकों का उपयोग आपके ब्राउज़िंग अनुभव को बेहतर करने, साइट ट्रैफ़िक का विश्लेषण करने और व्यक्तिगत विज्ञापन दिखाने के लिए करता है। हम निम्नलिखित प्रकार की कुकीज़ का उपयोग करते हैं:
+
+- आवश्यक कुकीज़: ये कुकीज़ साइट के ठीक से काम करने के लिए आवश्यक हैं। वे पेज नेविगेशन और सुरक्षित क्षेत्रों तक पहुँच जैसी बुनियादी सुविधाओं को सक्षम करते हैं।
+- विश्लेषण कुकीज़: ये कुकीज़ हमें यह समझने में मदद करते हैं कि विजिटर साइट से कैसे इंटरैक्ट करते हैं।
+- विज्ञापन कुकीज़: ये कुकीज़ आप और आपके हितों के लिए अधिक प्रासंगिक विज्ञापन दिखाने के लिए उपयोग किए जाते हैं।
+
+Google AdSense और तृतीय-पक्ष कुकीज़
+हम Google AdSense का उपयोग करते हैं, जो Google LLC द्वारा प्रदान किया गया एक तृतीय-पक्ष विज्ञापन सेवा है, हमारी साइट पर विज्ञापन दिखाने के लिए। Google AdSense कुकीज़ (डबलक्लिक कुकी सहित) का उपयोग करता है आपकी पूर्ववर्ती विजिटों के आधार पर विज्ञापन दिखाने के लिए।
+
+आप https://www.google.com/settings/ads पर Google Ads सेटिंग्स पर जाकर व्यक्तिगत विज्ञापन से ऑप्ट आउट कर सकते हैं। आप https://optout.networkadvertising.org/ पर भी तृतीय-पक्ष कुकीज़ से ऑप्ट आउट कर सकते हैं।
+
+तृतीय-पक्ष वेंडर
+अन्य तृतीय-पक्ष वेंडर भी विभिन्न साइटों पर आपकी ब्राउज़िंग गतिविधियों के बारे में जानकारी कुछ करने के लिए कुकीज़ और समान तकनीकों का उपयोग कर सकते हैं।
+
+कुकी प्रबंधन
+u0935ेब ब्राउज़र आपको सेटिंग्स के माध्यम से कुकीज़ को नियंत्रित करने की अनुमति देते हैं। आप कुकीज़ को अस्वीकार करने या कुकी भेजने पर सतर्कित करने के लिए ब्राउज़र सेट कर सकते हैं। कृपया ध्यान दें कि यदि आप कुकीज़ को अक्षम करते हैं, तो साइट की कुछ सुविधाएँ ठीक से काम नहीं कर सकतीं।`,
+        it: `Il nostro Sito utilizza cookie e tecnologie di tracciamento simili per migliorare la vostra esperienza di navigazione, analizzare il traffico del sito e mostrare pubblicità personalizzate. Utilizziamo i seguenti tipi di cookie:
+
+- Cookie essenziali: Questi cookie sono necessari per il corretto funzionamento del Sito. Abilitano funzionalità di base come la navigazione e l’accesso alle aree protette.
+- Cookie analitici: Questi cookie ci aiutano a capire come i visitatori interagiscono con il Sito raccogliendo e segnalando informazioni in modo anonimo.
+- Cookie pubblicitari: Questi cookie vengono utilizzati per mostrare pubblicità più rilevanti per voi e i vostri interessi.
+
+Google AdSense e cookie di terze parti
+Utilizziamo Google AdSense, un servizio pubblicitario di terze parti fornito da Google LLC, per visualizzare annunci sul nostro Sito. Google AdSense utilizza cookie (incluso il cookie DoubleClick) per mostrare annunci in base alle vostre visite precedenti al nostro Sito o ad altri siti web.
+
+Potete rinunciare alla pubblicità personalizzata visitando le impostazioni degli annunci Google all’indirizzo https://www.google.com/settings/ads. In alternativa, potete rinunciare ai cookie di terze parti per la pubblicità basata sugli interessi visitando la pagina di opt-out della Network Advertising Initiative all’indirizzo https://optout.networkadvertising.org/.
+
+Fornitori di terze parti
+Altri fornitori di terze parti, tra cui reti pubblicitarie e fornitori di analisi, possono anch’essi utilizzare cookie, web beacon o tecnologie simili per raccogliere informazioni sulle vostre attività di navigazione su diversi siti web nel tempo.
+
+Gestione dei cookie
+La maggior parte dei browser web permette di controllare i cookie tramite le impostazioni. Potete impostare il browser per rifiutare i cookie o per avvisarvi quando vengono inviati. Si prega di notare che disabilitando i cookie, alcune funzionalità del Sito potrebbero non funzionare correttamente.`,
       } as Record<Locale, string>,
     },
     {
@@ -213,6 +405,12 @@ A maioria dos navegadores da web permite que você controle cookies por meio de 
         ko: '4. Google AdSense 및 타사 쿠키 선언',
         es: '4. Declaración de Google AdSense y Cookies de Terceros',
         pt: '4. Declaração do Google AdSense e Cookies de Terceiros',
+        fr: '4. Déclaration Google AdSense et cookies tiers',
+        de: '4. Google AdSense- und Drittanbieter-Cookie-Erklärung',
+        ru: '4. Заявление Google AdSense и сторонних файлов cookie',
+        ar: '4. إعلان Google AdSense وملفات تعريف الارتباط من طرف ثالث',
+        hi: '4. Google AdSense और तृतीय-पक्ष कुकी घोषणा',
+        it: '4. Dichiarazione Google AdSense e cookie di terze parti',
       } as Record<Locale, string>,
       bodies: {
         en: `In compliance with Google's EU User Consent Policy and similar regulations worldwide, we provide the following specific notice regarding our use of Google AdSense:
@@ -377,6 +575,168 @@ O uso de cookies de publicidade pelo Google permite que ele e seus parceiros exi
 5. Usar as configurações de ID de publicidade do seu dispositivo móvel para limitar o rastreamento de anúncios
 
 Não transferimos nenhum dado pessoal para o Google. Os dados coletados pelo Google AdSense são regidos pela Política de Privacidade do Google (https://policies.google.com/privacy).`,
+        fr: `En cumplimiento de la Política de Consentimiento de Usuarios de la UE de Google y regulaciones similares en todo el mundo, proporcionamos el siguiente aviso específico sobre nuestro uso de Google AdSense:
+
+Google AdSense es un servicio proporcionado por Google LLC que nos permite mostrar anuncios dirigidos en nuestro Sitio. Como parte de este servicio, Google y sus socios utilizan cookies y otras tecnologías de seguimiento para recopilar datos sobre sus actividades de navegación en diferentes sitios web a lo largo del tiempo. Estos datos se utilizan para:
+
+- Mostrar anuncios más relevantes para usted y sus intereses (publicidad basada en intereses)
+- Limitar el número de veces que ve un anuncio en particular
+- Medir la efectividad de las campañas publicitarias
+- Generar estadísticas agregadas sobre el rendimiento de los anuncios
+
+Los tipos de datos recopilados pueden incluir:
+
+- Su dirección IP (truncada/anónima cuando lo requiera la ley local)
+- Tipo y versión del navegador
+- Tipo de dispositivo y sistema operativo
+- Páginas visitadas en nuestro Sitio y otros sitios web
+- Datos de clics e interacción con anuncios
+- Identificadores únicos de dispositivo
+
+El uso de cookies publicitarias por parte de Google le permite a él y a sus socios mostrar anuncios basados en su visita a nuestro Sitio y/u otros sitios en Internet. Usted tiene derecho a controlar si se utilizan estas cookies. Puede:
+
+1. Visitar la Configuración de anuncios de Google (https://www.google.com/settings/ads) para gestionar sus preferencias y optar por no recibir publicidad personalizada
+2. Visitar la página de exclusión de la Network Advertising Initiative (https://optout.networkadvertising.org/)
+3. Visitar la página de Elección del Consumidor de la Digital Advertising Alliance (https://www.aboutads.info/choices/)
+4. Configurar su navegador para bloquear o eliminar cookies
+5. Usar la configuración de ID de publicidad de su dispositivo móvil para limitar el seguimiento de anuncios
+
+No transferimos ningún dato personal a Google. Los datos recopilados por Google AdSense se rigen por la Política de Privacidad de Google (https://policies.google.com/privacy).`,
+        de: `En cumplimiento de la Política de Consentimiento de Usuarios de la UE de Google y regulaciones similares en todo el mundo, proporcionamos el siguiente aviso específico sobre nuestro uso de Google AdSense:
+
+Google AdSense es un servicio proporcionado por Google LLC que nos permite mostrar anuncios dirigidos en nuestro Sitio. Como parte de este servicio, Google y sus socios utilizan cookies y otras tecnologías de seguimiento para recopilar datos sobre sus actividades de navegación en diferentes sitios web a lo largo del tiempo. Estos datos se utilizan para:
+
+- Mostrar anuncios más relevantes para usted y sus intereses (publicidad basada en intereses)
+- Limitar el número de veces que ve un anuncio en particular
+- Medir la efectividad de las campañas publicitarias
+- Generar estadísticas agregadas sobre el rendimiento de los anuncios
+
+Los tipos de datos recopilados pueden incluir:
+
+- Su dirección IP (truncada/anónima cuando lo requiera la ley local)
+- Tipo y versión del navegador
+- Tipo de dispositivo y sistema operativo
+- Páginas visitadas en nuestro Sitio y otros sitios web
+- Datos de clics e interacción con anuncios
+- Identificadores únicos de dispositivo
+
+El uso de cookies publicitarias por parte de Google le permite a él y a sus socios mostrar anuncios basados en su visita a nuestro Sitio y/u otros sitios en Internet. Usted tiene derecho a controlar si se utilizan estas cookies. Puede:
+
+1. Visitar la Configuración de anuncios de Google (https://www.google.com/settings/ads) para gestionar sus preferencias y optar por no recibir publicidad personalizada
+2. Visitar la página de exclusión de la Network Advertising Initiative (https://optout.networkadvertising.org/)
+3. Visitar la página de Elección del Consumidor de la Digital Advertising Alliance (https://www.aboutads.info/choices/)
+4. Configurar su navegador para bloquear o eliminar cookies
+5. Usar la configuración de ID de publicidad de su dispositivo móvil para limitar el seguimiento de anuncios
+
+No transferimos ningún dato personal a Google. Los datos recopilados por Google AdSense se rigen por la Política de Privacidad de Google (https://policies.google.com/privacy).`,
+        ru: `En cumplimiento de la Política de Consentimiento de Usuarios de la UE de Google y regulaciones similares en todo el mundo, proporcionamos el siguiente aviso específico sobre nuestro uso de Google AdSense:
+
+Google AdSense es un servicio proporcionado por Google LLC que nos permite mostrar anuncios dirigidos en nuestro Sitio. Como parte de este servicio, Google y sus socios utilizan cookies y otras tecnologías de seguimiento para recopilar datos sobre sus actividades de navegación en diferentes sitios web a lo largo del tiempo. Estos datos se utilizan para:
+
+- Mostrar anuncios más relevantes para usted y sus intereses (publicidad basada en intereses)
+- Limitar el número de veces que ve un anuncio en particular
+- Medir la efectividad de las campañas publicitarias
+- Generar estadísticas agregadas sobre el rendimiento de los anuncios
+
+Los tipos de datos recopilados pueden incluir:
+
+- Su dirección IP (truncada/anónima cuando lo requiera la ley local)
+- Tipo y versión del navegador
+- Tipo de dispositivo y sistema operativo
+- Páginas visitadas en nuestro Sitio y otros sitios web
+- Datos de clics e interacción con anuncios
+- Identificadores únicos de dispositivo
+
+El uso de cookies publicitarias por parte de Google le permite a él y a sus socios mostrar anuncios basados en su visita a nuestro Sitio y/u otros sitios en Internet. Usted tiene derecho a controlar si se utilizan estas cookies. Puede:
+
+1. Visitar la Configuración de anuncios de Google (https://www.google.com/settings/ads) para gestionar sus preferencias y optar por no recibir publicidad personalizada
+2. Visitar la página de exclusión de la Network Advertising Initiative (https://optout.networkadvertising.org/)
+3. Visitar la página de Elección del Consumidor de la Digital Advertising Alliance (https://www.aboutads.info/choices/)
+4. Configurar su navegador para bloquear o eliminar cookies
+5. Usar la configuración de ID de publicidad de su dispositivo móvil para limitar el seguimiento de anuncios
+
+No transferimos ningún dato personal a Google. Los datos recopilados por Google AdSense se rigen por la Política de Privacidad de Google (https://policies.google.com/privacy).`,
+        ar: `En cumplimiento de la Política de Consentimiento de Usuarios de la UE de Google y regulaciones similares en todo el mundo, proporcionamos el siguiente aviso específico sobre nuestro uso de Google AdSense:
+
+Google AdSense es un servicio proporcionado por Google LLC que nos permite mostrar anuncios dirigidos en nuestro Sitio. Como parte de este servicio, Google y sus socios utilizan cookies y otras tecnologías de seguimiento para recopilar datos sobre sus actividades de navegación en diferentes sitios web a lo largo del tiempo. Estos datos se utilizan para:
+
+- Mostrar anuncios más relevantes para usted y sus intereses (publicidad basada en intereses)
+- Limitar el número de veces que ve un anuncio en particular
+- Medir la efectividad de las campañas publicitarias
+- Generar estadísticas agregadas sobre el rendimiento de los anuncios
+
+Los tipos de datos recopilados pueden incluir:
+
+- Su dirección IP (truncada/anónima cuando lo requiera la ley local)
+- Tipo y versión del navegador
+- Tipo de dispositivo y sistema operativo
+- Páginas visitadas en nuestro Sitio y otros sitios web
+- Datos de clics e interacción con anuncios
+- Identificadores únicos de dispositivo
+
+El uso de cookies publicitarias por parte de Google le permite a él y a sus socios mostrar anuncios basados en su visita a nuestro Sitio y/u otros sitios en Internet. Usted tiene derecho a controlar si se utilizan estas cookies. Puede:
+
+1. Visitar la Configuración de anuncios de Google (https://www.google.com/settings/ads) para gestionar sus preferencias y optar por no recibir publicidad personalizada
+2. Visitar la página de exclusión de la Network Advertising Initiative (https://optout.networkadvertising.org/)
+3. Visitar la página de Elección del Consumidor de la Digital Advertising Alliance (https://www.aboutads.info/choices/)
+4. Configurar su navegador para bloquear o eliminar cookies
+5. Usar la configuración de ID de publicidad de su dispositivo móvil para limitar el seguimiento de anuncios
+
+No transferimos ningún dato personal a Google. Los datos recopilados por Google AdSense se rigen por la Política de Privacidad de Google (https://policies.google.com/privacy).`,
+        hi: `En cumplimiento de la Política de Consentimiento de Usuarios de la UE de Google y regulaciones similares en todo el mundo, proporcionamos el siguiente aviso específico sobre nuestro uso de Google AdSense:
+
+Google AdSense es un servicio proporcionado por Google LLC que nos permite mostrar anuncios dirigidos en nuestro Sitio. Como parte de este servicio, Google y sus socios utilizan cookies y otras tecnologías de seguimiento para recopilar datos sobre sus actividades de navegación en diferentes sitios web a lo largo del tiempo. Estos datos se utilizan para:
+
+- Mostrar anuncios más relevantes para usted y sus intereses (publicidad basada en intereses)
+- Limitar el número de veces que ve un anuncio en particular
+- Medir la efectividad de las campañas publicitarias
+- Generar estadísticas agregadas sobre el rendimiento de los anuncios
+
+Los tipos de datos recopilados pueden incluir:
+
+- Su dirección IP (truncada/anónima cuando lo requiera la ley local)
+- Tipo y versión del navegador
+- Tipo de dispositivo y sistema operativo
+- Páginas visitadas en nuestro Sitio y otros sitios web
+- Datos de clics e interacción con anuncios
+- Identificadores únicos de dispositivo
+
+El uso de cookies publicitarias por parte de Google le permite a él y a sus socios mostrar anuncios basados en su visita a nuestro Sitio y/u otros sitios en Internet. Usted tiene derecho a controlar si se utilizan estas cookies. Puede:
+
+1. Visitar la Configuración de anuncios de Google (https://www.google.com/settings/ads) para gestionar sus preferencias y optar por no recibir publicidad personalizada
+2. Visitar la página de exclusión de la Network Advertising Initiative (https://optout.networkadvertising.org/)
+3. Visitar la página de Elección del Consumidor de la Digital Advertising Alliance (https://www.aboutads.info/choices/)
+4. Configurar su navegador para bloquear o eliminar cookies
+5. Usar la configuración de ID de publicidad de su dispositivo móvil para limitar el seguimiento de anuncios
+
+No transferimos ningún dato personal a Google. Los datos recopilados por Google AdSense se rigen por la Política de Privacidad de Google (https://policies.google.com/privacy).`,
+        it: `En cumplimiento de la Política de Consentimiento de Usuarios de la UE de Google y regulaciones similares en todo el mundo, proporcionamos el siguiente aviso específico sobre nuestro uso de Google AdSense:
+
+Google AdSense es un servicio proporcionado por Google LLC que nos permite mostrar anuncios dirigidos en nuestro Sitio. Como parte de este servicio, Google y sus socios utilizan cookies y otras tecnologías de seguimiento para recopilar datos sobre sus actividades de navegación en diferentes sitios web a lo largo del tiempo. Estos datos se utilizan para:
+
+- Mostrar anuncios más relevantes para usted y sus intereses (publicidad basada en intereses)
+- Limitar el número de veces que ve un anuncio en particular
+- Medir la efectividad de las campañas publicitarias
+- Generar estadísticas agregadas sobre el rendimiento de los anuncios
+
+Los tipos de datos recopilados pueden incluir:
+
+- Su dirección IP (truncada/anónima cuando lo requiera la ley local)
+- Tipo y versión del navegador
+- Tipo de dispositivo y sistema operativo
+- Páginas visitadas en nuestro Sitio y otros sitios web
+- Datos de clics e interacción con anuncios
+- Identificadores únicos de dispositivo
+
+El uso de cookies publicitarias por parte de Google le permite a él y a sus socios mostrar anuncios basados en su visita a nuestro Sitio y/u otros sitios en Internet. Usted tiene derecho a controlar si se utilizan estas cookies. Puede:
+
+1. Visitar la Configuración de anuncios de Google (https://www.google.com/settings/ads) para gestionar sus preferencias y optar por no recibir publicidad personalizada
+2. Visitar la página de exclusión de la Network Advertising Initiative (https://optout.networkadvertising.org/)
+3. Visitar la página de Elección del Consumidor de la Digital Advertising Alliance (https://www.aboutads.info/choices/)
+4. Configurar su navegador para bloquear o eliminar cookies
+5. Usar la configuración de ID de publicidad de su dispositivo móvil para limitar el seguimiento de anuncios
+
+No transferimos ningún dato personal a Google. Los datos recopilados por Google AdSense se rigen por la Política de Privacidad de Google (https://policies.google.com/privacy).`,
       } as Record<Locale, string>,
     },
     {
@@ -388,6 +748,12 @@ Não transferimos nenhum dado pessoal para o Google. Os dados coletados pelo Goo
         ko: '5. 정보 사용 방법',
         es: '5. Cómo Usamos su Información',
         pt: '5. Como Usamos Suas Informações',
+        fr: '5. Comment nous utilisons vos informations',
+        de: '5. Wie wir Ihre Informationen nutzen',
+        ru: '5. Как мы используем вашу информацию',
+        ar: '5. كيف نستخدم معلوماتك',
+        hi: '5. हम आपकी जानकारी का उपयोग कैसे करते हैं',
+        it: '5. Come utilizziamo le vostre informazioni',
       } as Record<Locale, string>,
       bodies: {
         en: `We use the information we collect for the following purposes:
@@ -450,6 +816,66 @@ No vendemos, intercambiamos ni alquilamos su información personal a terceros. N
 - Cumprir obrigações legais e aplicar nossos Termos de Serviço
 
 Não vendemos, trocamos ou alugamos suas informações pessoais para terceiros. Não usamos os dados inseridos na ferramenta de conversão de unidades para qualquer finalidade que não seja realizar a conversão solicitada por você.`,
+        fr: `Utilizamos la información que recopilamos para los siguientes fines:
+
+- Operar, mantener y mejorar el Sitio y sus funciones
+- Comprender cómo los usuarios interactúan con el Sitio y analizar patrones de uso
+- Detectar, prevenir y abordar problemas técnicos y amenazas de seguridad
+- Mostrar anuncios relevantes a través de Google AdSense y otras redes publicitarias
+- Comunicarnos con usted si nos contacta con consultas o solicitudes de soporte
+- Cumplir con obligaciones legales y hacer cumplir nuestros Términos de Servicio
+
+No vendemos, intercambiamos ni alquilamos su información personal a terceros. No utilizamos los datos ingresados en la herramienta conversora de unidades para ningún otro propósito que no sea realizar la conversión solicitada por usted.`,
+        de: `Utilizamos la información que recopilamos para los siguientes fines:
+
+- Operar, mantener y mejorar el Sitio y sus funciones
+- Comprender cómo los usuarios interactúan con el Sitio y analizar patrones de uso
+- Detectar, prevenir y abordar problemas técnicos y amenazas de seguridad
+- Mostrar anuncios relevantes a través de Google AdSense y otras redes publicitarias
+- Comunicarnos con usted si nos contacta con consultas o solicitudes de soporte
+- Cumplir con obligaciones legales y hacer cumplir nuestros Términos de Servicio
+
+No vendemos, intercambiamos ni alquilamos su información personal a terceros. No utilizamos los datos ingresados en la herramienta conversora de unidades para ningún otro propósito que no sea realizar la conversión solicitada por usted.`,
+        ru: `Utilizamos la información que recopilamos para los siguientes fines:
+
+- Operar, mantener y mejorar el Sitio y sus funciones
+- Comprender cómo los usuarios interactúan con el Sitio y analizar patrones de uso
+- Detectar, prevenir y abordar problemas técnicos y amenazas de seguridad
+- Mostrar anuncios relevantes a través de Google AdSense y otras redes publicitarias
+- Comunicarnos con usted si nos contacta con consultas o solicitudes de soporte
+- Cumplir con obligaciones legales y hacer cumplir nuestros Términos de Servicio
+
+No vendemos, intercambiamos ni alquilamos su información personal a terceros. No utilizamos los datos ingresados en la herramienta conversora de unidades para ningún otro propósito que no sea realizar la conversión solicitada por usted.`,
+        ar: `Utilizamos la información que recopilamos para los siguientes fines:
+
+- Operar, mantener y mejorar el Sitio y sus funciones
+- Comprender cómo los usuarios interactúan con el Sitio y analizar patrones de uso
+- Detectar, prevenir y abordar problemas técnicos y amenazas de seguridad
+- Mostrar anuncios relevantes a través de Google AdSense y otras redes publicitarias
+- Comunicarnos con usted si nos contacta con consultas o solicitudes de soporte
+- Cumplir con obligaciones legales y hacer cumplir nuestros Términos de Servicio
+
+No vendemos, intercambiamos ni alquilamos su información personal a terceros. No utilizamos los datos ingresados en la herramienta conversora de unidades para ningún otro propósito que no sea realizar la conversión solicitada por usted.`,
+        hi: `Utilizamos la información que recopilamos para los siguientes fines:
+
+- Operar, mantener y mejorar el Sitio y sus funciones
+- Comprender cómo los usuarios interactúan con el Sitio y analizar patrones de uso
+- Detectar, prevenir y abordar problemas técnicos y amenazas de seguridad
+- Mostrar anuncios relevantes a través de Google AdSense y otras redes publicitarias
+- Comunicarnos con usted si nos contacta con consultas o solicitudes de soporte
+- Cumplir con obligaciones legales y hacer cumplir nuestros Términos de Servicio
+
+No vendemos, intercambiamos ni alquilamos su información personal a terceros. No utilizamos los datos ingresados en la herramienta conversora de unidades para ningún otro propósito que no sea realizar la conversión solicitada por usted.`,
+        it: `Utilizamos la información que recopilamos para los siguientes fines:
+
+- Operar, mantener y mejorar el Sitio y sus funciones
+- Comprender cómo los usuarios interactúan con el Sitio y analizar patrones de uso
+- Detectar, prevenir y abordar problemas técnicos y amenazas de seguridad
+- Mostrar anuncios relevantes a través de Google AdSense y otras redes publicitarias
+- Comunicarnos con usted si nos contacta con consultas o solicitudes de soporte
+- Cumplir con obligaciones legales y hacer cumplir nuestros Términos de Servicio
+
+No vendemos, intercambiamos ni alquilamos su información personal a terceros. No utilizamos los datos ingresados en la herramienta conversora de unidades para ningún otro propósito que no sea realizar la conversión solicitada por usted.`,
       } as Record<Locale, string>,
     },
     {
@@ -461,6 +887,12 @@ Não vendemos, trocamos ou alugamos suas informações pessoais para terceiros. 
         ko: '6. 데이터 보관 및 보안',
         es: '6. Retención y Seguridad de los Datos',
         pt: '6. Retenção e Segurança de Dados',
+        fr: '6. Conservation et sécurité des données',
+        de: '6. Datenaufbewahrung und Sicherheit',
+        ru: '6. Хранение и защита данных',
+        ar: '6. الاحتفاظ بالبيانات والأمان',
+        hi: '6. डेटा प्रतिधारण और सुरक्षा',
+        it: '6. Conservazione e sicurezza dei dati',
       } as Record<Locale, string>,
       bodies: {
         en: `We retain automatically collected analytics data for a period of up to 26 months, after which it is aggregated or deleted. If you contact us via email, we will retain your communication and contact information only for as long as necessary to respond to your inquiry and for record-keeping purposes.
@@ -493,6 +925,36 @@ El Sitio no almacena ningún dato personal ingresado en la herramienta conversor
 Implementamos medidas de segurança padrão da indústria para proteger suas informações, incluindo criptografia SSL/TLS para transmissão de dados. No entanto, esteja ciente de que nenhum método de armazenamento eletrônico ou transmissão pela Internet é 100% seguro, e não podemos garantir segurança absoluta.
 
 O Site não armazena nenhum dado pessoal inserido na ferramenta de conversão — todos os cálculos de conversão são realizados no lado do cliente usando JavaScript no seu navegador.`,
+        fr: `Conservamos los datos de análisis recopilados automáticamente por un período de hasta 26 meses, después del cual se agregan o eliminan. Si se comunica con nosotros por correo electrónico, conservaremos su comunicación e información de contacto solo durante el tiempo necesario para responder a su consulta y para fines de mantenimiento de registros.
+
+Implementamos medidas de seguridad estándar de la industria para proteger su información, incluido el cifrado SSL/TLS para la transmisión de datos. Sin embargo, tenga en cuenta que ningún método de almacenamiento electrónico o transmisión a través de Internet es 100% seguro, y no podemos garantizar una seguridad absoluta.
+
+El Sitio no almacena ningún dato personal ingresado en la herramienta conversora — todos los cálculos de conversión se realizan del lado del cliente usando JavaScript en su navegador.`,
+        de: `Conservamos los datos de análisis recopilados automáticamente por un período de hasta 26 meses, después del cual se agregan o eliminan. Si se comunica con nosotros por correo electrónico, conservaremos su comunicación e información de contacto solo durante el tiempo necesario para responder a su consulta y para fines de mantenimiento de registros.
+
+Implementamos medidas de seguridad estándar de la industria para proteger su información, incluido el cifrado SSL/TLS para la transmisión de datos. Sin embargo, tenga en cuenta que ningún método de almacenamiento electrónico o transmisión a través de Internet es 100% seguro, y no podemos garantizar una seguridad absoluta.
+
+El Sitio no almacena ningún dato personal ingresado en la herramienta conversora — todos los cálculos de conversión se realizan del lado del cliente usando JavaScript en su navegador.`,
+        ru: `Conservamos los datos de análisis recopilados automáticamente por un período de hasta 26 meses, después del cual se agregan o eliminan. Si se comunica con nosotros por correo electrónico, conservaremos su comunicación e información de contacto solo durante el tiempo necesario para responder a su consulta y para fines de mantenimiento de registros.
+
+Implementamos medidas de seguridad estándar de la industria para proteger su información, incluido el cifrado SSL/TLS para la transmisión de datos. Sin embargo, tenga en cuenta que ningún método de almacenamiento electrónico o transmisión a través de Internet es 100% seguro, y no podemos garantizar una seguridad absoluta.
+
+El Sitio no almacena ningún dato personal ingresado en la herramienta conversora — todos los cálculos de conversión se realizan del lado del cliente usando JavaScript en su navegador.`,
+        ar: `Conservamos los datos de análisis recopilados automáticamente por un período de hasta 26 meses, después del cual se agregan o eliminan. Si se comunica con nosotros por correo electrónico, conservaremos su comunicación e información de contacto solo durante el tiempo necesario para responder a su consulta y para fines de mantenimiento de registros.
+
+Implementamos medidas de seguridad estándar de la industria para proteger su información, incluido el cifrado SSL/TLS para la transmisión de datos. Sin embargo, tenga en cuenta que ningún método de almacenamiento electrónico o transmisión a través de Internet es 100% seguro, y no podemos garantizar una seguridad absoluta.
+
+El Sitio no almacena ningún dato personal ingresado en la herramienta conversora — todos los cálculos de conversión se realizan del lado del cliente usando JavaScript en su navegador.`,
+        hi: `Conservamos los datos de análisis recopilados automáticamente por un período de hasta 26 meses, después del cual se agregan o eliminan. Si se comunica con nosotros por correo electrónico, conservaremos su comunicación e información de contacto solo durante el tiempo necesario para responder a su consulta y para fines de mantenimiento de registros.
+
+Implementamos medidas de seguridad estándar de la industria para proteger su información, incluido el cifrado SSL/TLS para la transmisión de datos. Sin embargo, tenga en cuenta que ningún método de almacenamiento electrónico o transmisión a través de Internet es 100% seguro, y no podemos garantizar una seguridad absoluta.
+
+El Sitio no almacena ningún dato personal ingresado en la herramienta conversora — todos los cálculos de conversión se realizan del lado del cliente usando JavaScript en su navegador.`,
+        it: `Conservamos los datos de análisis recopilados automáticamente por un período de hasta 26 meses, después del cual se agregan o eliminan. Si se comunica con nosotros por correo electrónico, conservaremos su comunicación e información de contacto solo durante el tiempo necesario para responder a su consulta y para fines de mantenimiento de registros.
+
+Implementamos medidas de seguridad estándar de la industria para proteger su información, incluido el cifrado SSL/TLS para la transmisión de datos. Sin embargo, tenga en cuenta que ningún método de almacenamiento electrónico o transmisión a través de Internet es 100% seguro, y no podemos garantizar una seguridad absoluta.
+
+El Sitio no almacena ningún dato personal ingresado en la herramienta conversora — todos los cálculos de conversión se realizan del lado del cliente usando JavaScript en su navegador.`,
       } as Record<Locale, string>,
     },
     {
@@ -504,6 +966,12 @@ O Site não armazena nenhum dado pessoal inserido na ferramenta de conversão �
         ko: '7. 타사 링크 및 서비스',
         es: '7. Enlaces y Servicios de Terceros',
         pt: '7. Links e Serviços de Terceiros',
+        fr: '7. Liens et services tiers',
+        de: '7. Drittanbieter-Links und -Dienste',
+        ru: '7. Ссылки и сервисы третьих сторон',
+        ar: '7. روابط وخدمات طرف ثالث',
+        hi: '7. तृतीय-पक्ष लिंक और सेवाएँ',
+        it: '7. Link e servizi di terze parti',
       } as Record<Locale, string>,
       bodies: {
         en: `Our Site may contain links to third-party websites or services that are not owned or controlled by us. We have no control over, and assume no responsibility for, the content, privacy policies, or practices of any third-party websites or services. We strongly advise you to review the privacy policy of every site you visit.
@@ -560,6 +1028,60 @@ Utilizamos os seguintes serviços de terceiros em nosso Site:
 - Google Fonts (tipografia) — Política de Privacidade: https://policies.google.com/privacy
 
 Estes serviços de terceiros têm suas próprias políticas de privacidade e práticas de coleta de dados, que são independentes das nossas.`,
+        fr: `Nuestro Sitio puede contener enlaces a sitios web o servicios de terceros que no son propiedad ni están controlados por nosotros. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Le recomendamos encarecidamente que revise la política de privacidad de cada sitio que visite.
+
+Utilizamos los siguientes servicios de terceros en nuestro Sitio:
+
+- Google AdSense (publicidad) — Política de Privacidad: https://policies.google.com/privacy
+- Vercel Analytics (análisis anónimo del sitio) — Política de Privacidad: https://vercel.com/legal/privacy-policy
+- Google Fonts (tipografía) — Política de Privacidad: https://policies.google.com/privacy
+
+Estos servicios de terceros tienen sus propias políticas de privacidad y prácticas de recopilación de datos, que son independientes de las nuestras.`,
+        de: `Nuestro Sitio puede contener enlaces a sitios web o servicios de terceros que no son propiedad ni están controlados por nosotros. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Le recomendamos encarecidamente que revise la política de privacidad de cada sitio que visite.
+
+Utilizamos los siguientes servicios de terceros en nuestro Sitio:
+
+- Google AdSense (publicidad) — Política de Privacidad: https://policies.google.com/privacy
+- Vercel Analytics (análisis anónimo del sitio) — Política de Privacidad: https://vercel.com/legal/privacy-policy
+- Google Fonts (tipografía) — Política de Privacidad: https://policies.google.com/privacy
+
+Estos servicios de terceros tienen sus propias políticas de privacidad y prácticas de recopilación de datos, que son independientes de las nuestras.`,
+        ru: `Nuestro Sitio puede contener enlaces a sitios web o servicios de terceros que no son propiedad ni están controlados por nosotros. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Le recomendamos encarecidamente que revise la política de privacidad de cada sitio que visite.
+
+Utilizamos los siguientes servicios de terceros en nuestro Sitio:
+
+- Google AdSense (publicidad) — Política de Privacidad: https://policies.google.com/privacy
+- Vercel Analytics (análisis anónimo del sitio) — Política de Privacidad: https://vercel.com/legal/privacy-policy
+- Google Fonts (tipografía) — Política de Privacidad: https://policies.google.com/privacy
+
+Estos servicios de terceros tienen sus propias políticas de privacidad y prácticas de recopilación de datos, que son independientes de las nuestras.`,
+        ar: `Nuestro Sitio puede contener enlaces a sitios web o servicios de terceros que no son propiedad ni están controlados por nosotros. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Le recomendamos encarecidamente que revise la política de privacidad de cada sitio que visite.
+
+Utilizamos los siguientes servicios de terceros en nuestro Sitio:
+
+- Google AdSense (publicidad) — Política de Privacidad: https://policies.google.com/privacy
+- Vercel Analytics (análisis anónimo del sitio) — Política de Privacidad: https://vercel.com/legal/privacy-policy
+- Google Fonts (tipografía) — Política de Privacidad: https://policies.google.com/privacy
+
+Estos servicios de terceros tienen sus propias políticas de privacidad y prácticas de recopilación de datos, que son independientes de las nuestras.`,
+        hi: `Nuestro Sitio puede contener enlaces a sitios web o servicios de terceros que no son propiedad ni están controlados por nosotros. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Le recomendamos encarecidamente que revise la política de privacidad de cada sitio que visite.
+
+Utilizamos los siguientes servicios de terceros en nuestro Sitio:
+
+- Google AdSense (publicidad) — Política de Privacidad: https://policies.google.com/privacy
+- Vercel Analytics (análisis anónimo del sitio) — Política de Privacidad: https://vercel.com/legal/privacy-policy
+- Google Fonts (tipografía) — Política de Privacidad: https://policies.google.com/privacy
+
+Estos servicios de terceros tienen sus propias políticas de privacidad y prácticas de recopilación de datos, que son independientes de las nuestras.`,
+        it: `Nuestro Sitio puede contener enlaces a sitios web o servicios de terceros que no son propiedad ni están controlados por nosotros. No tenemos control ni asumimos responsabilidad alguna por el contenido, las políticas de privacidad o las prácticas de sitios web o servicios de terceros. Le recomendamos encarecidamente que revise la política de privacidad de cada sitio que visite.
+
+Utilizamos los siguientes servicios de terceros en nuestro Sitio:
+
+- Google AdSense (publicidad) — Política de Privacidad: https://policies.google.com/privacy
+- Vercel Analytics (análisis anónimo del sitio) — Política de Privacidad: https://vercel.com/legal/privacy-policy
+- Google Fonts (tipografía) — Política de Privacidad: https://policies.google.com/privacy
+
+Estos servicios de terceros tienen sus propias políticas de privacidad y prácticas de recopilación de datos, que son independientes de las nuestras.`,
       } as Record<Locale, string>,
     },
     {
@@ -571,6 +1093,12 @@ Estes serviços de terceiros têm suas próprias políticas de privacidade e pr�
         ko: '8. 아동 프라이버시',
         es: '8. Privacidad de los Menores',
         pt: '8. Privacidade de Crianças',
+        fr: '8. Confidentialité des enfants',
+        de: '8. Datenschutz für Kinder',
+        ru: '8. Конфиденциальность детей',
+        ar: '8. خصوصية الأطفال',
+        hi: '8. बच्चों की गोपनीयता',
+        it: '8. Privacy dei minori',
       } as Record<Locale, string>,
       bodies: {
         en: `Our Site is not directed to children under the age of 13 (or the applicable age of consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe that a child has provided us with personal information, please contact us immediately, and we will take steps to delete such information.`,
@@ -579,6 +1107,12 @@ Estes serviços de terceiros têm suas próprias políticas de privacidade e pr�
         ko: `당사 사이트는 13세(또는 해당 관할권의 해당 동의 연령) 미만의 아동을 대상으로 하지 않습니다. 당사는 아동으로부터 고의로 개인정보를 수집하지 않습니다. 아동이 당사에 개인정보를 제공했다고 생각되면 즉시 연락해 주시기 바랍니다. 당사는 해당 정보를 삭제하기 위한 조치를 취할 것입니다.`,
         es: `Nuestro Sitio no está dirigido a niños menores de 13 años (o la edad de consentimiento aplicable en su jurisdicción). No recopilamos a sabiendas información personal de niños. Si cree que un niño nos ha proporcionado información personal, comuníquese con nosotros de inmediato y tomaremos medidas para eliminar dicha información.`,
         pt: `Nosso Site não é direcionado a crianças menores de 13 anos (ou a idade de consentimento aplicável em sua jurisdição). Não coletamos intencionalmente informações pessoais de crianças. Se você acredita que uma criança nos forneceu informações pessoais, entre em contato conosco imediatamente e tomaremos medidas para excluir tais informações.`,
+        fr: `Nosso Site não é direcionado a crianças menores de 13 anos (ou a idade de consentimento aplicável em sua jurisdição). Não coletamos intencionalmente informações pessoais de crianças. Se você acredita que uma criança nos forneceu informações pessoais, entre em contato conosco imediatamente e tomaremos medidas para excluir tais informações.`,
+        de: `Nosso Site não é direcionado a crianças menores de 13 anos (ou a idade de consentimento aplicável em sua jurisdição). Não coletamos intencionalmente informações pessoais de crianças. Se você acredita que uma criança nos forneceu informações pessoais, entre em contato conosco imediatamente e tomaremos medidas para excluir tais informações.`,
+        ru: `Nosso Site não é direcionado a crianças menores de 13 anos (ou a idade de consentimento aplicável em sua jurisdição). Não coletamos intencionalmente informações pessoais de crianças. Se você acredita que uma criança nos forneceu informações pessoais, entre em contato conosco imediatamente e tomaremos medidas para excluir tais informações.`,
+        ar: `Nosso Site não é direcionado a crianças menores de 13 anos (ou a idade de consentimento aplicável em sua jurisdição). Não coletamos intencionalmente informações pessoais de crianças. Se você acredita que uma criança nos forneceu informações pessoais, entre em contato conosco imediatamente e tomaremos medidas para excluir tais informações.`,
+        hi: `Nosso Site não é direcionado a crianças menores de 13 anos (ou a idade de consentimento aplicável em sua jurisdição). Não coletamos intencionalmente informações pessoais de crianças. Se você acredita que uma criança nos forneceu informações pessoais, entre em contato conosco imediatamente e tomaremos medidas para excluir tais informações.`,
+        it: `Nosso Site não é direcionado a crianças menores de 13 anos (ou a idade de consentimento aplicável em sua jurisdição). Não coletamos intencionalmente informações pessoais de crianças. Se você acredita que uma criança nos forneceu informações pessoais, entre em contato conosco imediatamente e tomaremos medidas para excluir tais informações.`,
       } as Record<Locale, string>,
     },
     {
@@ -590,6 +1124,12 @@ Estes serviços de terceiros têm suas próprias políticas de privacidade e pr�
         ko: '9. 귀하의 권리(GDPR, CCPA 및 기타 규정)',
         es: '9. Sus Derechos (GDPR, CCPA y Otras Regulaciones)',
         pt: '9. Seus Direitos (GDPR, CCPA e Outros Regulamentos)',
+        fr: '9. Vos droits (RGPD, CCPA et autres réglementations)',
+        de: '9. Ihre Rechte (DSGVO, CCPA und andere Vorschriften)',
+        ru: '9. Ваши права (GDPR, CCPA и другие нормативные акты)',
+        ar: '9. حقوقك (GDPR، CCPA واللوائح الأخرى)',
+        hi: '9. आपके अधिकार (GDPR, CCPA और अन्य विनियम)',
+        it: '9. I vostri diritti (GDPR, CCPA e altre normative)',
       } as Record<Locale, string>,
       bodies: {
         en: `Depending on your jurisdiction, you may have the following rights regarding your personal information:
@@ -718,6 +1258,132 @@ Para usuários no Brasil, a Lei Geral de Proteção de Dados (LGPD) fornece dire
 Para usuários no Japão, a Lei de Proteção de Informações Pessoais (APPI) rege nosso tratamento de seus dados.
 
 Para usuários na Coreia do Sul, a Lei de Proteção de Informações Pessoais (PIPA) rege nosso tratamento de seus dados.`,
+        fr: `Dependiendo de su jurisdicción, usted puede tener los siguientes derechos con respecto a su información personal:
+
+- Derecho de Acceso: Puede solicitar una copia de la información personal que tenemos sobre usted.
+- Derecho de Rectificación: Puede solicitar que corrijamos cualquier información inexacta o incompleta.
+- Derecho de Supresión ("Derecho al Olvido"): Puede solicitar que eliminemos su información personal, sujeto a ciertas excepciones.
+- Derecho a la Limitación del Tratamiento: Puede solicitar que limitemos el procesamiento de su información.
+- Derecho a la Portabilidad de los Datos: Puede solicitar que proporcionemos su información en un formato estructurado, de uso común y legible por máquina.
+- Derecho de Oposición: Puede oponerse al procesamiento de su información para fines de marketing directo o por motivos relacionados con su situación particular.
+- Derecho a Retirar el Consentimiento: Si dependemos de su consentimiento para procesar su información, usted tiene derecho a retirar ese consentimiento en cualquier momento.
+
+Para ejercer cualquiera de estos derechos, comuníquese con nosotros utilizando la información proporcionada en la sección "Contáctenos". Responderemos a su solicitud dentro del plazo requerido por la ley aplicable.
+
+Para usuarios del Espacio Económico Europeo (EEE) o del Reino Unido, el controlador de datos es {siteName}. Nuestra base legal para procesar su información incluye su consentimiento, nuestros intereses legítimos en operar y mejorar el Sitio, y el cumplimiento de obligaciones legales.
+
+Para usuarios de California (EE.UU.), la Ley de Privacidad del Consumidor de California (CCPA) le otorga derechos adicionales, incluido el derecho a saber qué información personal se recopila sobre usted y el derecho a optar por no vender su información personal. No vendemos su información personal.
+
+Para usuarios de Brasil, la Lei Geral de Proteção de Dados (LGPD) proporciona derechos similares.
+
+Para usuarios de Japón, la Ley de Protección de Información Personal (APPI) regula nuestro manejo de sus datos.
+
+Para usuarios de Corea del Sur, la Ley de Protección de Información Personal (PIPA) regula nuestro manejo de sus datos.`,
+        de: `Dependiendo de su jurisdicción, usted puede tener los siguientes derechos con respecto a su información personal:
+
+- Derecho de Acceso: Puede solicitar una copia de la información personal que tenemos sobre usted.
+- Derecho de Rectificación: Puede solicitar que corrijamos cualquier información inexacta o incompleta.
+- Derecho de Supresión ("Derecho al Olvido"): Puede solicitar que eliminemos su información personal, sujeto a ciertas excepciones.
+- Derecho a la Limitación del Tratamiento: Puede solicitar que limitemos el procesamiento de su información.
+- Derecho a la Portabilidad de los Datos: Puede solicitar que proporcionemos su información en un formato estructurado, de uso común y legible por máquina.
+- Derecho de Oposición: Puede oponerse al procesamiento de su información para fines de marketing directo o por motivos relacionados con su situación particular.
+- Derecho a Retirar el Consentimiento: Si dependemos de su consentimiento para procesar su información, usted tiene derecho a retirar ese consentimiento en cualquier momento.
+
+Para ejercer cualquiera de estos derechos, comuníquese con nosotros utilizando la información proporcionada en la sección "Contáctenos". Responderemos a su solicitud dentro del plazo requerido por la ley aplicable.
+
+Para usuarios del Espacio Económico Europeo (EEE) o del Reino Unido, el controlador de datos es {siteName}. Nuestra base legal para procesar su información incluye su consentimiento, nuestros intereses legítimos en operar y mejorar el Sitio, y el cumplimiento de obligaciones legales.
+
+Para usuarios de California (EE.UU.), la Ley de Privacidad del Consumidor de California (CCPA) le otorga derechos adicionales, incluido el derecho a saber qué información personal se recopila sobre usted y el derecho a optar por no vender su información personal. No vendemos su información personal.
+
+Para usuarios de Brasil, la Lei Geral de Proteção de Dados (LGPD) proporciona derechos similares.
+
+Para usuarios de Japón, la Ley de Protección de Información Personal (APPI) regula nuestro manejo de sus datos.
+
+Para usuarios de Corea del Sur, la Ley de Protección de Información Personal (PIPA) regula nuestro manejo de sus datos.`,
+        ru: `Dependiendo de su jurisdicción, usted puede tener los siguientes derechos con respecto a su información personal:
+
+- Derecho de Acceso: Puede solicitar una copia de la información personal que tenemos sobre usted.
+- Derecho de Rectificación: Puede solicitar que corrijamos cualquier información inexacta o incompleta.
+- Derecho de Supresión ("Derecho al Olvido"): Puede solicitar que eliminemos su información personal, sujeto a ciertas excepciones.
+- Derecho a la Limitación del Tratamiento: Puede solicitar que limitemos el procesamiento de su información.
+- Derecho a la Portabilidad de los Datos: Puede solicitar que proporcionemos su información en un formato estructurado, de uso común y legible por máquina.
+- Derecho de Oposición: Puede oponerse al procesamiento de su información para fines de marketing directo o por motivos relacionados con su situación particular.
+- Derecho a Retirar el Consentimiento: Si dependemos de su consentimiento para procesar su información, usted tiene derecho a retirar ese consentimiento en cualquier momento.
+
+Para ejercer cualquiera de estos derechos, comuníquese con nosotros utilizando la información proporcionada en la sección "Contáctenos". Responderemos a su solicitud dentro del plazo requerido por la ley aplicable.
+
+Para usuarios del Espacio Económico Europeo (EEE) o del Reino Unido, el controlador de datos es {siteName}. Nuestra base legal para procesar su información incluye su consentimiento, nuestros intereses legítimos en operar y mejorar el Sitio, y el cumplimiento de obligaciones legales.
+
+Para usuarios de California (EE.UU.), la Ley de Privacidad del Consumidor de California (CCPA) le otorga derechos adicionales, incluido el derecho a saber qué información personal se recopila sobre usted y el derecho a optar por no vender su información personal. No vendemos su información personal.
+
+Para usuarios de Brasil, la Lei Geral de Proteção de Dados (LGPD) proporciona derechos similares.
+
+Para usuarios de Japón, la Ley de Protección de Información Personal (APPI) regula nuestro manejo de sus datos.
+
+Para usuarios de Corea del Sur, la Ley de Protección de Información Personal (PIPA) regula nuestro manejo de sus datos.`,
+        ar: `Dependiendo de su jurisdicción, usted puede tener los siguientes derechos con respecto a su información personal:
+
+- Derecho de Acceso: Puede solicitar una copia de la información personal que tenemos sobre usted.
+- Derecho de Rectificación: Puede solicitar que corrijamos cualquier información inexacta o incompleta.
+- Derecho de Supresión ("Derecho al Olvido"): Puede solicitar que eliminemos su información personal, sujeto a ciertas excepciones.
+- Derecho a la Limitación del Tratamiento: Puede solicitar que limitemos el procesamiento de su información.
+- Derecho a la Portabilidad de los Datos: Puede solicitar que proporcionemos su información en un formato estructurado, de uso común y legible por máquina.
+- Derecho de Oposición: Puede oponerse al procesamiento de su información para fines de marketing directo o por motivos relacionados con su situación particular.
+- Derecho a Retirar el Consentimiento: Si dependemos de su consentimiento para procesar su información, usted tiene derecho a retirar ese consentimiento en cualquier momento.
+
+Para ejercer cualquiera de estos derechos, comuníquese con nosotros utilizando la información proporcionada en la sección "Contáctenos". Responderemos a su solicitud dentro del plazo requerido por la ley aplicable.
+
+Para usuarios del Espacio Económico Europeo (EEE) o del Reino Unido, el controlador de datos es {siteName}. Nuestra base legal para procesar su información incluye su consentimiento, nuestros intereses legítimos en operar y mejorar el Sitio, y el cumplimiento de obligaciones legales.
+
+Para usuarios de California (EE.UU.), la Ley de Privacidad del Consumidor de California (CCPA) le otorga derechos adicionales, incluido el derecho a saber qué información personal se recopila sobre usted y el derecho a optar por no vender su información personal. No vendemos su información personal.
+
+Para usuarios de Brasil, la Lei Geral de Proteção de Dados (LGPD) proporciona derechos similares.
+
+Para usuarios de Japón, la Ley de Protección de Información Personal (APPI) regula nuestro manejo de sus datos.
+
+Para usuarios de Corea del Sur, la Ley de Protección de Información Personal (PIPA) regula nuestro manejo de sus datos.`,
+        hi: `Dependiendo de su jurisdicción, usted puede tener los siguientes derechos con respecto a su información personal:
+
+- Derecho de Acceso: Puede solicitar una copia de la información personal que tenemos sobre usted.
+- Derecho de Rectificación: Puede solicitar que corrijamos cualquier información inexacta o incompleta.
+- Derecho de Supresión ("Derecho al Olvido"): Puede solicitar que eliminemos su información personal, sujeto a ciertas excepciones.
+- Derecho a la Limitación del Tratamiento: Puede solicitar que limitemos el procesamiento de su información.
+- Derecho a la Portabilidad de los Datos: Puede solicitar que proporcionemos su información en un formato estructurado, de uso común y legible por máquina.
+- Derecho de Oposición: Puede oponerse al procesamiento de su información para fines de marketing directo o por motivos relacionados con su situación particular.
+- Derecho a Retirar el Consentimiento: Si dependemos de su consentimiento para procesar su información, usted tiene derecho a retirar ese consentimiento en cualquier momento.
+
+Para ejercer cualquiera de estos derechos, comuníquese con nosotros utilizando la información proporcionada en la sección "Contáctenos". Responderemos a su solicitud dentro del plazo requerido por la ley aplicable.
+
+Para usuarios del Espacio Económico Europeo (EEE) o del Reino Unido, el controlador de datos es {siteName}. Nuestra base legal para procesar su información incluye su consentimiento, nuestros intereses legítimos en operar y mejorar el Sitio, y el cumplimiento de obligaciones legales.
+
+Para usuarios de California (EE.UU.), la Ley de Privacidad del Consumidor de California (CCPA) le otorga derechos adicionales, incluido el derecho a saber qué información personal se recopila sobre usted y el derecho a optar por no vender su información personal. No vendemos su información personal.
+
+Para usuarios de Brasil, la Lei Geral de Proteção de Dados (LGPD) proporciona derechos similares.
+
+Para usuarios de Japón, la Ley de Protección de Información Personal (APPI) regula nuestro manejo de sus datos.
+
+Para usuarios de Corea del Sur, la Ley de Protección de Información Personal (PIPA) regula nuestro manejo de sus datos.`,
+        it: `Dependiendo de su jurisdicción, usted puede tener los siguientes derechos con respecto a su información personal:
+
+- Derecho de Acceso: Puede solicitar una copia de la información personal que tenemos sobre usted.
+- Derecho de Rectificación: Puede solicitar que corrijamos cualquier información inexacta o incompleta.
+- Derecho de Supresión ("Derecho al Olvido"): Puede solicitar que eliminemos su información personal, sujeto a ciertas excepciones.
+- Derecho a la Limitación del Tratamiento: Puede solicitar que limitemos el procesamiento de su información.
+- Derecho a la Portabilidad de los Datos: Puede solicitar que proporcionemos su información en un formato estructurado, de uso común y legible por máquina.
+- Derecho de Oposición: Puede oponerse al procesamiento de su información para fines de marketing directo o por motivos relacionados con su situación particular.
+- Derecho a Retirar el Consentimiento: Si dependemos de su consentimiento para procesar su información, usted tiene derecho a retirar ese consentimiento en cualquier momento.
+
+Para ejercer cualquiera de estos derechos, comuníquese con nosotros utilizando la información proporcionada en la sección "Contáctenos". Responderemos a su solicitud dentro del plazo requerido por la ley aplicable.
+
+Para usuarios del Espacio Económico Europeo (EEE) o del Reino Unido, el controlador de datos es {siteName}. Nuestra base legal para procesar su información incluye su consentimiento, nuestros intereses legítimos en operar y mejorar el Sitio, y el cumplimiento de obligaciones legales.
+
+Para usuarios de California (EE.UU.), la Ley de Privacidad del Consumidor de California (CCPA) le otorga derechos adicionales, incluido el derecho a saber qué información personal se recopila sobre usted y el derecho a optar por no vender su información personal. No vendemos su información personal.
+
+Para usuarios de Brasil, la Lei Geral de Proteção de Dados (LGPD) proporciona derechos similares.
+
+Para usuarios de Japón, la Ley de Protección de Información Personal (APPI) regula nuestro manejo de sus datos.
+
+Para usuarios de Corea del Sur, la Ley de Protección de Información Personal (PIPA) regula nuestro manejo de sus datos.`,
       } as Record<Locale, string>,
     },
     {
@@ -729,6 +1395,12 @@ Para usuários na Coreia do Sul, a Lei de Proteção de Informações Pessoais (
         ko: '10. 개인정보처리방침 변경',
         es: '10. Cambios a Esta Política de Privacidad',
         pt: '10. Alterações nesta Política de Privacidade',
+        fr: '10. Modifications de la présente politique',
+        de: '10. Änderungen dieser Datenschutzrichtlinie',
+        ru: '10. Изменения в Политике конфиденциальности',
+        ar: '10. التغييرات على سياسة الخصوصية هذه',
+        hi: '10. इस गोपनीयता नीति में परिवर्तन',
+        it: '10. Modifiche alla presente Informativa sulla Privacy',
       } as Record<Locale, string>,
       bodies: {
         en: `We reserve the right to update or modify this Privacy Policy at any time without prior notice. We will indicate the date of the most recent revision at the top of this page. We encourage you to review this Privacy Policy periodically to stay informed about how we are protecting your information. Your continued use of the Site after any changes to this Privacy Policy constitutes your acceptance of such changes.`,
@@ -737,6 +1409,12 @@ Para usuários na Coreia do Sul, a Lei de Proteção de Informações Pessoais (
         ko: `당사는 사전 통지 없이 언제든지 본 개인정보처리방침을 업데이트 또는 수정할 권리를 보유합니다. 최근 개정 날짜를 이 페이지 상단에 표시합니다. 개인정보처리방침을 정기적으로 검토하여 당사가 귀하의 정보를 보호하는 방법을 확인하시기 바랍니다. 본 개인정보처리방침의 변경 후에도 사이트를 계속 사용하면 귀하가 이러한 변경을 수락한 것으로 간주됩니다.`,
         es: `Nos reservamos el derecho de actualizar o modificar esta Política de Privacidad en cualquier momento sin previo aviso. Indicaremos la fecha de la revisión más reciente en la parte superior de esta página. Le recomendamos que revise periódicamente esta Política de Privacidad para mantenerse informado sobre cómo protegemos su información. El uso continuado del Sitio después de cualquier cambio a esta Política de Privacidad constituye su aceptación de dichos cambios.`,
         pt: `Reservamo-nos o direito de atualizar ou modificar esta Política de Privacidade a qualquer momento, sem aviso prévio. Indicaremos a data da revisão mais recente no topo desta página. Recomendamos que você revise esta Política de Privacidade periodicamente para se manter informado sobre como estamos protegendo suas informações. O uso contínuo do Site após quaisquer alterações nesta Política de Privacidade constitui sua aceitação de tais alterações.`,
+        fr: `Reservamo-nos o direito de atualizar ou modificar esta Política de Privacidade a qualquer momento, sem aviso prévio. Indicaremos a data da revisão mais recente no topo desta página. Recomendamos que você revise esta Política de Privacidade periodicamente para se manter informado sobre como estamos protegendo suas informações. O uso contínuo do Site após quaisquer alterações nesta Política de Privacidade constitui sua aceitação de tais alterações.`,
+        de: `Reservamo-nos o direito de atualizar ou modificar esta Política de Privacidade a qualquer momento, sem aviso prévio. Indicaremos a data da revisão mais recente no topo desta página. Recomendamos que você revise esta Política de Privacidade periodicamente para se manter informado sobre como estamos protegendo suas informações. O uso contínuo do Site após quaisquer alterações nesta Política de Privacidade constitui sua aceitação de tais alterações.`,
+        ru: `Reservamo-nos o direito de atualizar ou modificar esta Política de Privacidade a qualquer momento, sem aviso prévio. Indicaremos a data da revisão mais recente no topo desta página. Recomendamos que você revise esta Política de Privacidade periodicamente para se manter informado sobre como estamos protegendo suas informações. O uso contínuo do Site após quaisquer alterações nesta Política de Privacidade constitui sua aceitação de tais alterações.`,
+        ar: `Reservamo-nos o direito de atualizar ou modificar esta Política de Privacidade a qualquer momento, sem aviso prévio. Indicaremos a data da revisão mais recente no topo desta página. Recomendamos que você revise esta Política de Privacidade periodicamente para se manter informado sobre como estamos protegendo suas informações. O uso contínuo do Site após quaisquer alterações nesta Política de Privacidade constitui sua aceitação de tais alterações.`,
+        hi: `Reservamo-nos o direito de atualizar ou modificar esta Política de Privacidade a qualquer momento, sem aviso prévio. Indicaremos a data da revisão mais recente no topo desta página. Recomendamos que você revise esta Política de Privacidade periodicamente para se manter informado sobre como estamos protegendo suas informações. O uso contínuo do Site após quaisquer alterações nesta Política de Privacidade constitui sua aceitação de tais alterações.`,
+        it: `Reservamo-nos o direito de atualizar ou modificar esta Política de Privacidade a qualquer momento, sem aviso prévio. Indicaremos a data da revisão mais recente no topo desta página. Recomendamos que você revise esta Política de Privacidade periodicamente para se manter informado sobre como estamos protegendo suas informações. O uso contínuo do Site após quaisquer alterações nesta Política de Privacidade constitui sua aceitação de tais alterações.`,
       } as Record<Locale, string>,
     },
   ],
@@ -750,6 +1428,12 @@ const metaDescriptions: Record<Locale, string> = {
   ko: 'UnitConvert 개인정보처리방침 — 당사가 개인정보를 수집, 사용 및 보호하는 방법을 알아보세요. Google AdSense 타사 쿠키 공개를 포함합니다.',
   es: 'Política de Privacidad de UnitConvert — Conozca cómo recopilamos, usamos y protegemos su información personal. Incluye divulgación de cookies de terceros de Google AdSense.',
   pt: 'Política de Privacidade do UnitConvert — Saiba como coletamos, usamos e protegemos suas informações pessoais. Inclui divulgação de cookies de terceiros do Google AdSense.',
+  fr: 'Politique de Confidentialité de UnitConvert - Découvrez comment nous collectons, utilisons et protégeons vos informations personnelles. Inclut les divulgations de cookies tiers Google AdSense.',
+  de: 'Datenschutzrichtlinie von UnitConvert - Erfahren Sie, wie wir Ihre personenbezogenen Informationen erheben, nutzen und schützen. Enthält Google AdSense Drittanbieter-Cookie-Erklärungen.',
+  ru: 'Политика конфиденциальности UnitConvert - Узнайте, как мы собираем, используем и защищаем вашу личную информацию. Включает раскрытие информации о сторонних файлах cookie Google AdSense.',
+  ar: 'سياسة الخصوصية لـ UnitConvert - تعرف على كيفية جمع واستخدام وحماية معلوماتك الشخصية. تتضمن إفصاحات ملفات تعريف الارتباط من طرف ثالث Google AdSense.',
+  hi: 'UnitConvert गोपनीयता नीति - जानें हम आपकी व्यक्तिगत जानकारी को कैसे एकत्र, उपयोग और सुरक्षित करते हैं। Google AdSense तृतीय-पक्ष कुकी प्रकटीकरण शामिल हैं।',
+  it: 'Informativa sulla Privacy di UnitConvert - Scoprite come raccogliamo, utilizziamo e proteggiamo le vostre informazioni personali. Include divulgazioni sui cookie di terze parti di Google AdSense.',
 };
 
 export function generateStaticParams() {

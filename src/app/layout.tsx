@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: 'UnitConvert',
-    images: [{ url: `${SITE_DOMAIN}/og/home.svg`, width: 1200, height: 630 }],
+    images: [{ url: `${SITE_DOMAIN}/og/home.png`, width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@toolconv',
-    images: [`${SITE_DOMAIN}/og/home.svg`],
+    images: [`${SITE_DOMAIN}/og/home.png`],
   },
 };
 

@@ -20,7 +20,7 @@ export default function ConverterTool({ pair, locale }: Props) {
   const category = CATEGORIES.find(c => c.key === pair.categoryKey)!;
   const units = category.units;
   const isCurrency = pair.categoryKey === 'currency';
-  const exchangeRates = useExchangeRates();
+  const exchangeRates = useExchangeRates(isCurrency);
   const commonValues = useMemo(() => [0.1, 0.5, 1, 5, 10, 50, 100, 500, 1000], []);
 
   const convert = useCallback((val: number, from: string, to: string): number => {

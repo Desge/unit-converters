@@ -11,6 +11,12 @@ const pageContent = {
     ko: '회사 소개',
     es: 'Sobre Nosotros',
     pt: 'Sobre Nós',
+    fr: 'About Us',
+    de: 'About Us',
+    ru: 'About Us',
+    ar: 'About Us',
+    hi: 'About Us',
+    it: 'About Us',
   } as Record<Locale, string>,
   intro: {
     en: 'Learn more about {siteName} — the free, fast, and privacy-respecting online unit converter.',
@@ -19,6 +25,12 @@ const pageContent = {
     ko: '{siteName}에 대해 알아보세요 — 무료, 빠르고 개인정보를 존중하는 온라인 단위 변환기입니다.',
     es: 'Conozca más sobre {siteName} — el conversor de unidades en línea gratuito, rápido y que respeta la privacidad.',
     pt: 'Saiba mais sobre o {siteName} — o conversor de unidades online gratuito, rápido e que respeita a privacidade.',
+    fr: 'Learn more about {siteName} — the free, fast, and privacy-respecting online unit converter.',
+    de: 'Learn more about {siteName} — the free, fast, and privacy-respecting online unit converter.',
+    ru: 'Learn more about {siteName} — the free, fast, and privacy-respecting online unit converter.',
+    ar: 'Learn more about {siteName} — the free, fast, and privacy-respecting online unit converter.',
+    hi: 'Learn more about {siteName} — the free, fast, and privacy-respecting online unit converter.',
+    it: 'Learn more about {siteName} — the free, fast, and privacy-respecting online unit converter.',
   } as Record<Locale, string>,
   sections: [
     {
@@ -29,6 +41,12 @@ const pageContent = {
         ko: '저희의 사명',
         es: 'Nuestra Misión',
         pt: 'Nossa Missão',
+        fr: 'Our Mission',
+        de: 'Our Mission',
+        ru: 'Our Mission',
+        ar: 'Our Mission',
+        hi: 'Our Mission',
+        it: 'Our Mission',
       } as Record<Locale, string>,
       bodies: {
         en: `At {siteName}, our mission is to provide a simple, fast, and completely free unit conversion service that anyone can use, anywhere in the world. We believe that converting between different units of measurement should be straightforward and accessible to everyone — no registrations, no fees, no complicated interfaces.
@@ -61,6 +79,12 @@ Actualmente admitimos {categoryCount} categorías de medición con más de {pair
 Seja você um estudante se preparando para um exame, um engenheiro profissional trabalhando em um projeto, um viajante verificando taxas de câmbio, ou simplesmente alguém que precisa converter uma receita de xícaras para mililitros, o {siteName} está aqui para ajudar.
 
 Atualmente, suportamos {categoryCount} categorias de medição com mais de {pairCount} pares de conversão, cobrindo tudo, desde comprimento e peso até moeda e torque. Nossas ferramentas estão disponíveis em 6 idiomas: inglês, chinês, japonês, coreano, espanhol e português.`,
+        fr: '',
+        de: '',
+        ru: '',
+        ar: '',
+        hi: '',
+        it: '',
       } as Record<Locale, string>,
     },
     {
@@ -71,6 +95,12 @@ Atualmente, suportamos {categoryCount} categorias de medição com mais de {pair
         ko: '{siteName}을 선택해야 하는 이유',
         es: '¿Por qué elegir {siteName}?',
         pt: 'Por que escolher o {siteName}?',
+        fr: 'Why Choose {siteName}?',
+        de: 'Why Choose {siteName}?',
+        ru: 'Why Choose {siteName}?',
+        ar: 'Why Choose {siteName}?',
+        hi: 'Why Choose {siteName}?',
+        it: 'Why Choose {siteName}?',
       } as Record<Locale, string>,
       bodies: {
         en: `1. Completely Free: All conversion tools on {siteName} are 100% free to use. There are no hidden charges, subscription fees, or premium tiers.
@@ -139,6 +169,12 @@ Atualmente, suportamos {categoryCount} categorias de medição com mais de {pair
 5. Velocidade e Simplicidade: Sem necessidade de conta, sem espera, sem confusão. Basta selecionar suas unidades, inserir um valor e obter seu resultado instantaneamente.
 
 6. Funciona em Qualquer Lugar: Como um aplicativo web totalmente do lado do cliente, o {siteName} funciona em todos os navegadores e dispositivos modernos, incluindo computadores desktop, tablets e smartphones.`,
+        fr: '',
+        de: '',
+        ru: '',
+        ar: '',
+        hi: '',
+        it: '',
       } as Record<Locale, string>,
     },
     {
@@ -149,6 +185,12 @@ Atualmente, suportamos {categoryCount} categorias de medição com mais de {pair
         ko: '작동 방식',
         es: 'Cómo Funciona',
         pt: 'Como Funciona',
+        fr: 'How It Works',
+        de: 'How It Works',
+        ru: 'How It Works',
+        ar: 'How It Works',
+        hi: 'How It Works',
+        it: 'How It Works',
       } as Record<Locale, string>,
       bodies: {
         en: `{siteName} is built as a static site using Next.js, a modern React framework. The entire application runs entirely in your browser — no server-side processing is required for conversions. This means:
@@ -211,6 +253,12 @@ Todos nuestros datos de conversión son cuidadosamente seleccionados y revisados
 Nosso mecanismo de conversão suporta uma ampla gama de categorias de unidades, cada uma com fatores de conversão precisamente definidos. Para conversões multiplicativas simples (como comprimento ou peso), usamos fatores de conversão verificados. Para conversões mais complexas (como temperatura ou consumo de combustível), implementamos as fórmulas apropriadas.
 
 Todos os nossos dados de conversão são cuidadosamente selecionados e revisados regularmente para garantir a precisão. No entanto, conforme observado em nossos Termos de Serviço, recomendamos verificar independentemente as conversões críticas.`,
+        fr: '',
+        de: '',
+        ru: '',
+        ar: '',
+        hi: '',
+        it: '',
       } as Record<Locale, string>,
     },
     {
@@ -221,6 +269,12 @@ Todos os nossos dados de conversão são cuidadosamente selecionados e revisados
         ko: '저희의 가치',
         es: 'Nuestros Valores',
         pt: 'Nossos Valores',
+        fr: 'Our Values',
+        de: 'Our Values',
+        ru: 'Our Values',
+        ar: 'Our Values',
+        hi: 'Our Values',
+        it: 'Our Values',
       } as Record<Locale, string>,
       bodies: {
         en: `Free Access for Everyone: We believe that knowledge and tools should be accessible to all, regardless of geographic location or economic circumstances. That's why {siteName} will always remain free.
@@ -265,6 +319,12 @@ Privacidade por Design: Construímos o {siteName} desde o início com a privacid
 Simplicidade e Clareza: Acreditamos no poder da simplicidade. Nossa interface é limpa, intuitiva e focada no que importa — obter conversões precisas rapidamente, sem distrações.
 
 Melhoria Contínua: Estamos comprometidos em melhorar o {siteName} ao longo do tempo. Aceitamos feedback dos nossos usuários e trabalhamos continuamente para expandir nossa cobertura de conversão e melhorar a experiência do usuário.`,
+        fr: '',
+        de: '',
+        ru: '',
+        ar: '',
+        hi: '',
+        it: '',
       } as Record<Locale, string>,
     },
     {
@@ -275,6 +335,12 @@ Melhoria Contínua: Estamos comprometidos em melhorar o {siteName} ao longo do t
         ko: '면책 조항',
         es: 'Aviso Legal',
         pt: 'Aviso Legal',
+        fr: 'Disclaimer',
+        de: 'Disclaimer',
+        ru: 'Disclaimer',
+        ar: 'Disclaimer',
+        hi: 'Disclaimer',
+        it: 'Disclaimer',
       } as Record<Locale, string>,
       bodies: {
         en: `{siteName} provides conversion tools for informational and educational purposes only. While we strive for accuracy, we make no guarantees regarding the precision or suitability of conversion results for any particular purpose. Always verify critical conversions independently through appropriate professional channels.
@@ -295,6 +361,12 @@ Los tipos de cambio de divisas que se muestran en este sitio son solo para refer
         pt: `O {siteName} fornece ferramentas de conversão apenas para fins informativos e educacionais. Embora nos esforcemos pela precisão, não garantimos a exatidão ou adequação dos resultados de conversão para qualquer propósito específico. Sempre verifique as conversões críticas de forma independente através dos canais profissionais apropriados.
 
 As taxas de câmbio exibidas neste site são apenas para referência e podem não refletir as taxas atuais do mercado. Não fornecemos aconselhamento financeiro, jurídico ou médico através de nossas ferramentas de conversão.`,
+        fr: '',
+        de: '',
+        ru: '',
+        ar: '',
+        hi: '',
+        it: '',
       } as Record<Locale, string>,
     },
   ],
@@ -308,6 +380,12 @@ const metaDescriptions: Record<Locale, string> = {
   ko: 'UnitConvert 소개 — 6개 언어로 무료, 빠르고 개인정보를 존중하는 온라인 단위 변환을 제공하는 사명에 대해 알아보세요. 18개 카테고리, 3000개 이상의 변환 쌍.',
   es: 'Acerca de UnitConvert — Conozca nuestra misión de proporcionar conversiones de unidades en línea gratuitas, rápidas y que respetan la privacidad en 6 idiomas. Más de 3000 pares de conversión en 18 categorías.',
   pt: 'Sobre o UnitConvert — Saiba mais sobre nossa missão de fornecer conversões de unidades online gratuitas, rápidas e que respeitam a privacidade em 6 idiomas. Mais de 3000 pares de conversão em 18 categorias.',
+  fr: 'About UnitConvert — Learn about our mission to provide free, fast, and privacy-respecting online unit conversions in 6 languages. Over 3000 conversion pairs across 18 categories.',
+  de: 'About UnitConvert — Learn about our mission to provide free, fast, and privacy-respecting online unit conversions in 6 languages. Over 3000 conversion pairs across 18 categories.',
+  ru: 'About UnitConvert — Learn about our mission to provide free, fast, and privacy-respecting online unit conversions in 6 languages. Over 3000 conversion pairs across 18 categories.',
+  ar: 'About UnitConvert — Learn about our mission to provide free, fast, and privacy-respecting online unit conversions in 6 languages. Over 3000 conversion pairs across 18 categories.',
+  hi: 'About UnitConvert — Learn about our mission to provide free, fast, and privacy-respecting online unit conversions in 6 languages. Over 3000 conversion pairs across 18 categories.',
+  it: 'About UnitConvert — Learn about our mission to provide free, fast, and privacy-respecting online unit conversions in 6 languages. Over 3000 conversion pairs across 18 categories.',
 };
 
 export function generateStaticParams() {

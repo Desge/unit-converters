@@ -1,8 +1,8 @@
 import { LOCALES } from '@/lib/conversions';
 import type { Locale } from '@/lib/conversions';
 import { SITE } from '@/lib/seo';
-import { BLOG_ARTICLES } from '@/lib/blog-data';
-import Link from 'next/link';
+import { BLOG_ARTICLES, getBlogArticleLocales, getLocalizedBlogContent } from '@/lib/blog-data';
+import Link from '@/components/AppLink';
 import { notFound } from 'next/navigation';
 
 // ──── Translation Data ────
@@ -13,6 +13,12 @@ const BACK_TO_BLOG: Record<Locale, string> = {
   ko: '← 블로그로 돌아가기',
   es: '← Volver al Blog',
   pt: '← Voltar ao Blog',
+  fr: '← Retour au blog',
+  de: '← Zurück zum Blog',
+  ru: '← Назад в блог',
+  ar: '← العودة إلى المدونة',
+  hi: '← ब्लॉग पर वापस',
+  it: '← Torna al blog',
 };
 
 const RELATED_CONVERTER: Record<Locale, string> = {
@@ -22,6 +28,12 @@ const RELATED_CONVERTER: Record<Locale, string> = {
   ko: '변환기 사용해보기',
   es: 'Probar el Conversor',
   pt: 'Experimente o Conversor',
+  fr: 'Convertisseur associé',
+  de: 'Zugehöriger Konverter',
+  ru: 'Связанный конвертер',
+  ar: 'محول ذو صلة',
+  hi: 'संबंधित कनवर्टर',
+  it: 'Convertitore correlato',
 };
 
 const PUBLISHED: Record<Locale, string> = {
@@ -31,6 +43,27 @@ const PUBLISHED: Record<Locale, string> = {
   ko: '게시일',
   es: 'Publicado el',
   pt: 'Publicado em',
+  fr: 'Publié le',
+  de: 'Veröffentlicht am',
+  ru: 'Опубликовано',
+  ar: 'نُشر في',
+  hi: 'प्रकाशित',
+  it: 'Pubblicato il',
+};
+
+const ENGLISH_FALLBACK_NOTICE: Record<Locale, string> = {
+  en: 'This guide is available in English.',
+  zh: '本文当前提供英文版本，换算工具界面仍会按所选语言显示。',
+  ja: 'この記事は英語版で提供されています。変換ツールの画面は選択した言語で表示されます。',
+  ko: '이 가이드는 영어로 제공됩니다. 변환 도구 인터페이스는 선택한 언어로 계속 표시됩니다.',
+  es: 'Esta guía está disponible en inglés. La interfaz del conversor se mantiene en el idioma seleccionado.',
+  pt: 'Este guia está disponível em inglês. A interface do conversor permanece no idioma selecionado.',
+  fr: `Ce guide est disponible en anglais. L'interface du convertisseur reste dans la langue sélectionnée.`,
+  de: 'Dieser Leitfaden ist auf Englisch verfügbar. Die Konverteroberfläche bleibt in der ausgewählten Sprache.',
+  ru: 'Это руководство доступно на английском языке. Интерфейс конвертера остаётся на выбранном языке.',
+  ar: 'يتوفر هذا الدليل باللغة الإنجليزية. تظل واجهة المحول باللغة المحددة.',
+  hi: 'यह गाइड अंग्रेज़ी में उपलब्ध है। कनवर्टर इंटरफ़ेस चुनी गई भाषा में ही रहेगा।',
+  it: 'Questa guida è disponibile in inglese. L’interfaccia del convertitore resta nella lingua selezionata.',
 };
 
 // Extract converter links from the content
@@ -63,9 +96,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const article = BLOG_ARTICLES.find(a => a.slug === slug);
   if (!article) return {};
 
-  const title = `${article.title[l] || article.title.en} — ${SITE.name}`;
-  const description = article.description[l] || article.description.en;
-  const canonical = `${SITE.domain}/${locale}/blog/${slug}/`;
+  const content = getLocalizedBlogContent(article, l);
+  const title = `${content.title} — ${SITE.name}`;
+  const description = content.description;
+  const indexedLocales = getBlogArticleLocales(article);
+  const canonical = content.hasLocalizedBody
+    ? `${SITE.domain}/${locale}/blog/${slug}/`
+    : `${SITE.domain}/en/blog/${slug}/`;
 
   return {
     title,
@@ -75,7 +112,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       canonical,
       languages: {
         'x-default': `${SITE.domain}/en/blog/${slug}/`,
-        ...Object.fromEntries(LOCALES.map(loc => [loc, `${SITE.domain}/${loc}/blog/${slug}/`])),
+        ...Object.fromEntries(indexedLocales.map(loc => [loc, `${SITE.domain}/${loc}/blog/${slug}/`])),
       },
     },
     openGraph: {
@@ -86,11 +123,20 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       url: canonical,
       siteName: SITE.name,
       publishedTime: article.date,
+      images: [
+        {
+          url: `${SITE.domain}/og/blog-${slug}.png`,
+          width: 1200,
+          height: 630,
+          alt: title,
+        },
+      ],
     },
     twitter: {
       card: 'summary_large_image' as const,
+      images: [`${SITE.domain}/og/blog-${slug}.png`],
     },
-    robots: { index: true, follow: true },
+    robots: { index: content.hasLocalizedBody, follow: true },
   };
 }
 
@@ -104,8 +150,9 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ lo
     notFound();
   }
 
-  const title = article.title[l] || article.title.en;
-  const body = article.body[l] || article.body.en;
+  const content = getLocalizedBlogContent(article, l);
+  const title = content.title;
+  const body = content.body;
   const converterLinks = extractConverterSlugs(article.body.en);
 
   // Format date
@@ -133,6 +180,11 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ lo
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold mt-2 mb-4 text-[var(--text-primary)]">
             {title}
           </h1>
+          {!content.hasLocalizedBody && l !== 'en' && (
+            <p className="rounded-lg border border-[var(--border-color)] bg-[var(--bg-secondary)] px-4 py-3 text-sm text-[var(--text-secondary)]">
+              {ENGLISH_FALLBACK_NOTICE[l]}
+            </p>
+          )}
         </header>
 
         {/* Article Body with Prose */}
@@ -271,6 +323,22 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ lo
           </section>
         )}
 
+        {/* JSON-LD BreadcrumbList Schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: SITE.name, item: `${SITE.domain}/${locale}/` },
+                { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE.domain}/${locale}/blog/` },
+                { '@type': 'ListItem', position: 3, name: title },
+              ],
+            }),
+          }}
+        />
+
         {/* JSON-LD Article Schema */}
         <script
           type="application/ld+json"
@@ -283,14 +351,20 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ lo
               author: {
                 '@type': 'Organization',
                 name: SITE.name,
+                url: SITE.domain,
               },
               publisher: {
                 '@type': 'Organization',
                 name: SITE.name,
+                url: SITE.domain,
+                logo: {
+                  '@type': 'ImageObject',
+                  url: `${SITE.domain}/og-image.svg`,
+                },
               },
               datePublished: article.date,
               dateModified: article.date,
-              image: `${SITE.domain}/og/home.svg`,
+              image: `${SITE.domain}/og/blog-${slug}.png`,
               mainEntityOfPage: {
                 '@type': 'WebPage',
                 '@id': `${SITE.domain}/${locale}/blog/${slug}/`,

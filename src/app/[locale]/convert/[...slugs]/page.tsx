@@ -16,6 +16,26 @@ const ConverterTool = dynamic(() => import('@/components/ConverterTool'), {
   ),
 });
 
+const howToDesc = Object.fromEntries(LOCALES.map((locale) => [
+  locale,
+  'Use the converter to change a value from {from} to {to} instantly in your browser.',
+])) as Record<Locale, string>;
+
+const howToStep1 = Object.fromEntries(LOCALES.map((locale) => [
+  locale,
+  'Enter the {from} value you want to convert.',
+])) as Record<Locale, string>;
+
+const howToStep2 = Object.fromEntries(LOCALES.map((locale) => [
+  locale,
+  'Confirm the source unit is {from} and the target unit is {to}.',
+])) as Record<Locale, string>;
+
+const howToStep3 = Object.fromEntries(LOCALES.map((locale) => [
+  locale,
+  'Read the converted {to} result and copy it if needed.',
+])) as Record<Locale, string>;
+
 export function generateStaticParams() {
   const params: { locale: string; slugs: string[] }[] = [];
   for (const locale of LOCALES) {
@@ -63,12 +83,12 @@ export default function ConverterPage({ params }: { params: { locale: string; sl
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema(pair, locale)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFAQSchema(pair, locale)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateHowToSchema(
-        `${fromName} → ${toName} Converter`,
-        `Follow these simple steps to convert ${fromName} to ${toName} using our free online converter.`,
+        `${fromName} → ${toName} ${t('onlineConverter', locale)}`,
+        howToDesc[locale].replace('{from}', fromName).replace('{to}', toName),
         [
-          { name: 'Enter Value', text: `Type the ${fromName} value you want to convert in the input field.` },
-          { name: 'Select Units', text: `Choose ${fromName} as the source unit and ${toName} as the target unit from the dropdowns.` },
-          { name: 'Get Result', text: `The converted ${toName} value appears instantly, along with the conversion formula and table.` },
+          { name: t('enterValue', locale), text: howToStep1[locale].replace('{from}', fromName) },
+          { name: t('from', locale) + ' / ' + t('to', locale), text: howToStep2[locale].replace('{from}', fromName).replace('{to}', toName) },
+          { name: t('result', locale), text: howToStep3[locale].replace('{to}', toName) },
         ]
       )) }} />
 
@@ -97,11 +117,55 @@ export default function ConverterPage({ params }: { params: { locale: string; sl
       <ConverterTool pair={pair} locale={locale} />
 
       {/* Related Conversions */}
-      <div className="max-w-3xl mx-auto px-4 pb-16">
+      <div className="max-w-3xl mx-auto px-4 pb-16 space-y-8">
+        {/* FAQ Section - Visible HTML matching JSON-LD */}
         <div className="card p-6">
-          <h3 className="font-semibold text-lg mb-4">
+          <h2 className="font-semibold text-lg mb-4">{t('faqTitle', locale)}</h2>
+          <div className="space-y-4">
+            <div className="border-b border-[var(--border-color)] pb-4">
+              <h3 className="font-medium text-[var(--text-primary)] mb-2">
+                {locale === 'zh' ? `如何将${fromName}换算为${toName}？` :
+                 locale === 'ja' ? `${fromName}を${toName}に変換するには？` :
+                 locale === 'ko' ? `${fromName}을(를) ${toName}(으)로 변환하려면?` :
+                 locale === 'es' ? `¿Cómo convertir ${fromName} a ${toName}?` :
+                 locale === 'pt' ? `Como converter ${fromName} para ${toName}?` :
+                 `How do you convert ${fromName} to ${toName}?`}
+              </h3>
+              <p className="text-sm text-[var(--text-secondary)] leading-relaxed">
+                {locale === 'zh' ? `将${fromName}（${pair.from.symbol}）换算为${toName}（${pair.to.symbol}），使用公式：${pair.formula}。在上方的换算器中输入数值即可获得即时结果。` :
+                 locale === 'ja' ? `${fromName}（${pair.from.symbol}）を${toName}（${pair.to.symbol}）に変換するには、公式：${pair.formula} を使います。上記の変換ツールに値を入力すれば即座に結果が得られます。` :
+                 locale === 'ko' ? `${fromName}(${pair.from.symbol})을(를) ${toName}(${pair.to.symbol})으로 변환하려면 공식: ${pair.formula}을(를) 사용하세요. 위 변환기에 값을 입력하면 즉시 결과를 얻을 수 있습니다.` :
+                 locale === 'es' ? `Para convertir ${fromName} (${pair.from.symbol}) a ${toName} (${pair.to.symbol}), usa la fórmula: ${pair.formula}. Ingresa tu valor en el conversor de arriba para obtener resultados instantáneos.` :
+                 locale === 'pt' ? `Para converter ${fromName} (${pair.from.symbol}) para ${toName} (${pair.to.symbol}), use a fórmula: ${pair.formula}. Digite seu valor no conversor acima para obter resultados instantâneos.` :
+                 `To convert ${fromName} (${pair.from.symbol}) to ${toName} (${pair.to.symbol}), use the formula: ${pair.formula}. Enter your value in the converter above to get instant results.`}
+              </p>
+            </div>
+            <div className="pb-2">
+              <h3 className="font-medium text-[var(--text-primary)] mb-2">
+                {locale === 'zh' ? `1${fromName}等于多少${toName}？` :
+                 locale === 'ja' ? `1${fromName}は${toName}でいくらですか？` :
+                 locale === 'ko' ? `1 ${fromName}은(는) ${toName}으로 얼마인가요?` :
+                 locale === 'es' ? `¿Cuánto es 1 ${fromName} en ${toName}?` :
+                 locale === 'pt' ? `Quanto é 1 ${fromName} em ${toName}?` :
+                 `What is 1 ${fromName} in ${toName}?`}
+              </h3>
+              <p className="text-sm text-[var(--text-secondary)] leading-relaxed">
+                {locale === 'zh' ? `使用本页的免费换算器 — 只需输入 1，即可立即看到精确的${toName}换算结果。` :
+                 locale === 'ja' ? `このページの無料変換ツールを使って — 1と入力するだけで、正確な${toName}の値が即座に表示されます。` :
+                 locale === 'ko' ? `이 페이지의 무료 변환기를 사용하세요 — 1을 입력하면 정확한 ${toName} 값이 즉시 표시됩니다.` :
+                 locale === 'es' ? `Usa el conversor gratuito de esta página — simplemente escribe 1 y verás el equivalente exacto en ${toName} al instante.` :
+                 locale === 'pt' ? `Use o conversor gratuito desta página — basta digitar 1 e ver o equivalente exato em ${toName} instantaneamente.` :
+                 `Use the free converter on this page — just type 1 and see the exact ${toName} equivalent instantly.`}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* More Conversions */}
+        <div className="card p-6">
+          <h2 className="font-semibold text-lg mb-4">
             {t('more', locale)} {catName} {t('conversions', locale)}
-          </h3>
+          </h2>
           <div className="flex flex-wrap gap-2">
             {ALL_PAIRS
               .filter(p => p.categoryKey === pair.categoryKey && p.slug !== pair.slug)

@@ -15,13 +15,13 @@
 import type { Metadata } from 'next';
 
 // 所有支持的语言代码
-const LOCALES = ['en', 'zh', 'ja', 'ko', 'es', 'pt'] as const;
+const LOCALES = ['en', 'zh', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'ru', 'ar', 'hi', 'it'] as const;
 
 // 让搜索引擎知道这是一个重定向页面
 export const metadata: Metadata = {
   title: 'Redirecting...',
   robots: { index: false, follow: true },
-  alternates: { canonical: '/en/' },
+  alternates: { canonical: 'https://unit.toolconv.com/en/' },
 };
 
 export default function RootPage() {
@@ -29,9 +29,14 @@ export default function RootPage() {
   const detectScript = `(function(){
 var L=${JSON.stringify(LOCALES)};
 var l='en';
-try{var s=localStorage.getItem('locale');if(s&&L.indexOf(s)>=0)l=s;}catch(e){}
+// L0: 共享 cookie（跨子域语言偏好）— 最高优先级
+try{var m=document.cookie.match('(^|;)\\\\s*toolconv_lang\\\\s*=\\\\s*([^;]+)');if(m&&L.indexOf(m[2])>=0)l=m[2];}catch(e){}
+// L1: localStorage
+if(l==='en'){try{var s=localStorage.getItem('locale');if(s&&L.indexOf(s)>=0)l=s;}catch(e){}}
+// L2: navigator.language
 if(l==='en'){var n=(navigator.language||'').split('-')[0];if(L.indexOf(n)>=0)l=n;}
-if(l==='en'&&navigator.languages){for(var i=0;i<navigator.languages.length;i++){var m=navigator.languages[i].split('-')[0];if(L.indexOf(m)>=0){l=m;break;}}}
+// L3: navigator.languages
+if(l==='en'&&navigator.languages){for(var i=0;i<navigator.languages.length;i++){var mm=navigator.languages[i].split('-')[0];if(L.indexOf(mm)>=0){l=mm;break;}}}
 if(window.location.pathname==='/'||window.location.pathname===''){
   location.replace('/'+l+'/');
 }
@@ -82,12 +87,7 @@ if(window.location.pathname==='/'||window.location.pathname===''){
                 transition: 'background-color 0.15s',
               }}
             >
-              {locale === 'en' ? 'English' :
-               locale === 'zh' ? '中文' :
-               locale === 'ja' ? '日本語' :
-               locale === 'ko' ? '한국어' :
-               locale === 'es' ? 'Español' :
-               'Português'}
+              {{ 'en': 'English', 'zh': '中文', 'ja': '日本語', 'ko': '한국어', 'es': 'Español', 'pt': 'Português', 'fr': 'Français', 'de': 'Deutsch', 'ru': 'Русский', 'ar': 'العربية', 'hi': 'हिन्दी', 'it': 'Italiano' }[locale as string] || locale}
             </a>
           ))}
         </nav>

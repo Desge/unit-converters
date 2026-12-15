@@ -1,6 +1,6 @@
 'use client';
 import { useState, useEffect } from 'react';
-import Link from 'next/link';
+import Link from '@/components/AppLink';
 import { LOCALES } from '@/lib/conversions';
 import type { Locale } from '@/lib/conversions';
 

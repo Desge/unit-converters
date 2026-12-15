@@ -5,6 +5,7 @@
 - 应用使用 Next.js App Router 和静态导出。`next build` 生成的站点文件位于 `out/`，Vercel 按 Next.js 项目处理构建产物。
 - 页面是否可索引以页面元数据及 `src/lib/index-policy.ts` 为准。修改站点地图时复用这些规则，并验证静态导出的规范链接和索引指令。
 - `public/sitemap.xml` 是 `robots.txt` 指向的索引。`src/app/sitemap.ts` 负责导出分片，分片路径变化时需要同步更新索引，集成测试会比较索引和实际导出的分片集合。
+- 站内 `next/link` 统一通过 `src/components/AppLink.tsx` 封装（默认 `prefetch={false}`），禁止在页面或组件中直接引用 `next/link`，避免视口自动预取产生大量 Vercel CDN 请求；`tests/test_cdn_opt.py` 会自动校验该约束与 `robots.txt` / 静态缓存头策略。
 - Vercel CLI 可以上传带本地改动的源码。核对某个 Git 提交是否可作为发布基线时，应同时确认部署元数据、归档和运行行为。
 
 ## 已归档任务文档

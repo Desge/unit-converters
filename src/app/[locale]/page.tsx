@@ -2,7 +2,7 @@ import { LOCALES, CATEGORIES, ALL_PAIRS } from '@/lib/conversions';
 import type { Locale } from '@/lib/conversions';
 import { SITE, generateHomeMeta, generateWebSiteSchema } from '@/lib/seo';
 import { t } from '@/lib/i18n';
-import Link from 'next/link';
+import Link from '@/components/AppLink';
 
 export function generateStaticParams() {
   return LOCALES.map(locale => ({ locale }));

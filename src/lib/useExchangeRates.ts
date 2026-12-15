@@ -53,16 +53,15 @@ function writeLocalCache(rates: Record<string, number>, timestamp: string) {
 }
 
 /**
- * Hook to fetch live exchange rates from a free API.
- * Falls back to localStorage cache, then hardcoded rates.
- * Results are cached in module scope + localStorage.
+ * 仅在货币换算场景启用实时汇率拉取（enabled=true），避免非货币页面发起多余网络请求。
+ * 优先复用模块级缓存与 localStorage，失败时回退内置静态汇率。
  */
-export function useExchangeRates(): ExchangeRateData {
+export function useExchangeRates(enabled = true): ExchangeRateData {
   const [data, setData] = useState<ExchangeRateData>({
     rates: cachedRates ?? FALLBACK_RATES,
     lastUpdated: cachedTimestamp,
     isLive: cachedRates !== null,
-    loading: cachedRates === null,
+    loading: enabled && cachedRates === null,
   });
 
   const fetchRates = useCallback(async () => {
@@ -125,8 +124,9 @@ export function useExchangeRates(): ExchangeRateData {
   }, []);
 
   useEffect(() => {
+    if (!enabled) return;
     fetchRates();
-  }, [fetchRates]);
+  }, [enabled, fetchRates]);
 
   return data;
 }

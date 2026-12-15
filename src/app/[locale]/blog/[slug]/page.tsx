@@ -2,7 +2,7 @@ import { LOCALES } from '@/lib/conversions';
 import type { Locale } from '@/lib/conversions';
 import { SITE } from '@/lib/seo';
 import { BLOG_ARTICLES, getBlogArticleLocales, getLocalizedBlogContent } from '@/lib/blog-data';
-import Link from 'next/link';
+import Link from '@/components/AppLink';
 import { notFound } from 'next/navigation';
 
 // ──── Translation Data ────

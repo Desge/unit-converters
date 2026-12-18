@@ -13,6 +13,11 @@ OUT = ROOT / "out"
 SITE = "https://unit.toolconv.com"
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
+LOCALES = ["en", "zh", "ja", "ko", "es", "pt", "fr", "de", "ru", "ar", "hi", "it"]
+RETIRED_SUBDOMAIN_PATTERN = re.compile(
+    r"(?i)(?:image|video|cookmath|curtains|tracking|quilt|fiber|group|pullman)\.toolconv\.com"
+)
+
 ALLOWED_BOTS = [
     "Googlebot",
     "Google-InspectionTool",
@@ -127,6 +132,15 @@ class CdnOptimizationSourceTests(unittest.TestCase):
         self.assertNotIn("@vercel/analytics", layout)
         self.assertNotIn("@vercel/speed-insights", layout)
 
+    def test_source_has_no_links_to_retired_toolconv_subdomains(self):
+        hits = []
+        for path in sorted(SRC.rglob("*")):
+            if path.is_file() and path.suffix in {".ts", ".tsx"}:
+                content = path.read_text(encoding="utf-8")
+                if RETIRED_SUBDOMAIN_PATTERN.search(content):
+                    hits.append(path.relative_to(ROOT).as_posix())
+        self.assertEqual(hits, [], f"存在指向已下线子域的源码引用: {hits}")
+
     def test_vercel_headers_configure_cache_control_for_static_seo_files(self):
         config = json.loads((ROOT / "vercel.json").read_text(encoding="utf-8"))
         headers_by_source = {
@@ -195,3 +209,12 @@ class ExportedCdnOptimizationTests(unittest.TestCase):
             root = ET.parse(OUT / "sitemap" / f"{shard}.xml").getroot()
             total_urls += len(root.findall(NS + "url"))
         self.assertEqual(total_urls, 4452)
+
+    def test_home_pages_link_live_tools_without_retired_subdomains(self):
+        for locale in LOCALES:
+            with self.subTest(locale=locale):
+                html = (OUT / locale / "index.html").read_text(encoding="utf-8")
+                self.assertNotRegex(html, RETIRED_SUBDOMAIN_PATTERN)
+                hrefs = set(HtmlInspectParser(html).hrefs)
+                self.assertIn(f"https://pdf.toolconv.com/{locale}/", hrefs)
+                self.assertIn(f"https://audio.toolconv.com/{locale}/", hrefs)

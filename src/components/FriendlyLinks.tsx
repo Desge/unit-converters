@@ -15,8 +15,8 @@
  *   - 纯服务端组件，零客户端 JS
  *
  * 用法：
- *   <FooterSection locale="en" currentSite="image" themeMode="css-var" />
- *   <FooterSection locale="en" currentSite="pdf" themeMode="tailwind-dark" showBlog />
+ *   <FooterSection locale="en" currentSite="pdf" themeMode="css-var" />
+ *   <FooterSection locale="en" currentSite="audio" themeMode="tailwind-dark" showBlog />
  */
 
 import type { JSX } from 'react';
@@ -48,25 +48,6 @@ export const TOOLCONV_SITES: SiteInfo[] = [
       fr: 'Convertissez entre 100+ unités instantanément', de: 'Sofortige Umrechnung zwischen 100+ Einheiten',
       ru: 'Мгновенная конвертация 100+ единиц', ar: 'تحويل بين أكثر من 100 وحدة فوراً',
       hi: '100+ इकाइयों के बीच तुरंत रूपांतरण', it: 'Converti tra 100+ unità istantaneamente',
-    },
-  },
-  {
-    key: 'image',
-    emoji: '🖼️',
-    url: 'https://image.toolconv.com',
-    name: {
-      en: 'Image Tools', zh: '图片工具', ja: '画像ツール', ko: '이미지 도구',
-      es: 'Herramientas de Imagen', pt: 'Ferramentas de Imagem',
-      fr: "Outils d'Image", de: 'Bildwerkzeuge',
-      ru: 'Инструменты для изображений', ar: 'أدوات الصور', hi: 'छवि उपकरण', it: 'Strumenti per Immagini',
-    },
-    description: {
-      en: 'Compress, resize & convert images', zh: '压缩、调整和转换图片',
-      ja: '画像の圧縮・リサイズ・変換', ko: '이미지 압축, 리사이즈, 변환',
-      es: 'Comprime, redimensiona y convierte imágenes', pt: 'Comprima, redimensione e converta imagens',
-      fr: 'Compressez, redimensionnez et convertissez des images', de: 'Bilder komprimieren, skalieren und konvertieren',
-      ru: 'Сжатие, изменение размера и конвертация изображений', ar: 'ضغط وتغيير حجم وتحويل الصور',
-      hi: 'छवियों को संपीड़ित, पुनआकार और रूपांतरित करें', it: 'Comprimi, ridimensiona e converti immagini',
     },
   },
   {
@@ -105,25 +86,6 @@ export const TOOLCONV_SITES: SiteInfo[] = [
       fr: 'Convertissez, découpez et éditez des fichiers audio', de: 'Audiodateien konvertieren, schneiden und bearbeiten',
       ru: 'Конвертация, обрезка и редактирование аудио', ar: 'تحويل وقص وتحرير الملفات الصوتية',
       hi: 'ऑडियो फ़ाइलें रूपांतरित, ट्रिम और संपादित करें', it: 'Converti, taglia e modifica file audio',
-    },
-  },
-  {
-    key: 'video',
-    emoji: '🎬',
-    url: 'https://video.toolconv.com',
-    name: {
-      en: 'Video Tools', zh: '视频工具', ja: '動画ツール', ko: '비디오 도구',
-      es: 'Herramientas de Vídeo', pt: 'Ferramentas de Vídeo',
-      fr: 'Outils Vidéo', de: 'Videowerkzeuge',
-      ru: 'Видеоинструменты', ar: 'أدوات فيديو', hi: 'वीडियो उपकरण', it: 'Strumenti Video',
-    },
-    description: {
-      en: 'Convert, compress & edit videos', zh: '转换、压缩和编辑视频',
-      ja: '動画の変換・圧縮・編集', ko: '비디오 변환, 압축, 편집',
-      es: 'Convierte, comprime y edita vídeos', pt: 'Converta, comprima e edite vídeos',
-      fr: 'Convertissez, compressez et éditez des vidéos', de: 'Videos konvertieren, komprimieren und bearbeiten',
-      ru: 'Конвертация, сжатие и редактирование видео', ar: 'تحويل وضغط وتحرير مقاطع الفيديو',
-      hi: 'वीडियो रूपांतरण, संपीड़न और संपादन', it: 'Converti, comprimi e modifica video',
     },
   },
 ];
@@ -230,7 +192,7 @@ function CardLinks({
         <h3 className="mb-4 text-center text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">
           {labels.exploreMore}
         </h3>
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+        <div className="grid grid-cols-2 gap-3">
           {sites.map((site) => (
             <a
               key={site.key}
@@ -271,7 +233,7 @@ function CardLinks({
       >
         {labels.exploreMore}
       </h3>
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+      <div className="grid grid-cols-2 gap-3">
         {sites.map((site) => (
           <a
             key={site.key}
